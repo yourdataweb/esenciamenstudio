@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://esenciamenstudio.vilanovailageltru.info/sitemap.xml

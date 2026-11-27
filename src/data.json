@@ -1,0 +1,93 @@
+{
+  "slug": "esenciamenstudio",
+  "name": "Esencia Men Studio",
+  "legalName": "Esencia Men Studio - Barbería",
+  "schemaType": "HairSalon",
+  "primaryType": "barber_shop",
+  "street": "Carrer del Col·legi, 35, Loc 20",
+  "postalCode": "08800",
+  "city": "Vilanova i la Geltrú",
+  "region": "Barcelona",
+  "country": "ES",
+  "latitude": 41.2235678,
+  "longitude": 1.7255220999999998,
+  "phoneNational": "722 38 84 02",
+  "phoneE164": "+34722388402",
+  "phoneIsMobile": true,
+  "website": "",
+  "rating": 5.0,
+  "ratingCount": 147,
+  "plusCode": "6PFG+C6 Vilanova i la Geltrú, Spain",
+  "mapsPlaceUri": "https://maps.google.com/?cid=5047598722146343178&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "mapsReviewsUri": "https://www.google.com/maps/place//data=!4m4!3m3!1s0x12a38700df4b5ed9:0x460cac4b623f990a!9m1!1b1?g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "mapsDirectionsUri": "https://www.google.com/maps/dir//''/data=!4m7!4m6!1m1!4e2!1m2!1m1!1s0x12a38700df4b5ed9:0x460cac4b623f990a!3e0?g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+  "servesCuisine": [],
+  "acceptsReservations": false,
+  "dineIn": false,
+  "takeout": false,
+  "delivery": false,
+  "outdoorSeating": false,
+  "goodForGroups": false,
+  "goodForChildren": true,
+  "allowsDogs": false,
+  "servesDessert": false,
+  "servesCoffee": false,
+  "acceptsCards": true,
+  "wheelchairAccessible": true,
+  "parking": [],
+  "reviews": [
+    {
+      "author": "Lee Farrington",
+      "text": "Great barbers! I now live in Vilanova having lived in Barcelona for a number of years and this is as good as, if not better than the top ones in the city!\nGreat barbers who take their time and love their craft. 5/5.",
+      "rating": 5.0,
+      "language": "en",
+      "relative": "a year ago"
+    },
+    {
+      "author": "Alberto S",
+      "text": "I’ve been a client of Sergio’s for over three years, and I couldn’t be happier! The staff is super friendly, professional, and they treat every client with genuine care and attention. I highly recommend Escencia Men Studio to anyone looking for top quality service and a barbershop experience that stands out 🌟",
+      "rating": 5.0,
+      "language": "en",
+      "relative": "a year ago"
+    },
+    {
+      "author": "Artiom Jermakov",
+      "text": "Really good place , professional service , 100% recommend you this place. Even if you have longer hair like me",
+      "rating": 5.0,
+      "language": "en",
+      "relative": "12 months ago"
+    },
+    {
+      "author": "Jordi Suriol",
+      "text": "I have been a regular customer of Esencia Men Studio since day one and the truth is that I couldn't be happier with the experience. Since the first time I went there, the treatment has always been a 10 and I have found exactly what I was looking for in a barbershop: good professionals, attention to detail and a very pleasant atmosphere.\n\nI want to especially highlight Fede, Natan and Sergio, who are great professionals. They are always very attentive, they listen to what you want, take care of every detail and try to make the result always the best possible. In addition, they are very approachable and make each visit comfortable and pleasant.\n\nOne of the things I value most is that, after so many years of going there, they always maintain the same level of service and attention. It's not just about going to get your hair cut, but there is already this confidence of knowing that you are in good hands and that you will leave happy.\n\nIt is also worth highlighting the good atmosphere in the barbershop and the good vibes with the whole team. You can tell that there is a desire to do things well and this is reflected in the service.\n\nIn short, 100% recommended. Fede, Natan and Sergio are very good at what they do and are always on top of everything to make the experience great. Customer since day one and I hope to continue to be for a long time.\n\n💈🔥 Out of 10!",
+      "rating": 5.0,
+      "language": "en-US",
+      "relative": "2 months ago"
+    },
+    {
+      "author": "Victor Granel",
+      "text": "A top-notch barbershop with exceptional service and attention to detail that truly sets it apart. The quality is evident in both the service and the products they use. Professionalism, a great atmosphere, and impeccable results every time. Without a doubt, a place I'll always return to and wholeheartedly recommend.",
+      "rating": 5.0,
+      "language": "en-US",
+      "relative": "a month ago"
+    }
+  ],
+  "placeId": "ChIJ2V5L3wCHoxIRCpk_YkusDEY",
+  "heroPhoto": "assets/img/hero-photo.jpg",
+  "photoCredit": "Esencia Men Studio - Barbería",
+  "photoCreditUrl": "https://maps.google.com/maps/contrib/101771824316828077491",
+  "siteDomain": "vilanovailageltru.info",
+  "shortName": "Esencia Men",
+  "photoSelector": ".retrat img",
+  "cardRenderWidth": 1000,
+  "redirects": {
+    "ca": "/"
+  },
+  "manifestTheme": "#14181b",
+  "manifestBackground": "#f8f4ec",
+  "accent": "#14181b",
+  "deep": "#14181b",
+  "gold": "#c9a061",
+  "light": "#e8dfcd",
+  "paper": "#f8f4ec"
+}
