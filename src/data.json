@@ -89,5 +89,8 @@
   "deep": "#14181b",
   "gold": "#c9a061",
   "light": "#e8dfcd",
-  "paper": "#f8f4ec"
+  "paper": "#f8f4ec",
+  "offerEnds": "2027-02-27",
+  "buyUrl": "",
+  "offerEmail": ""
 }
