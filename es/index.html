@@ -41,6 +41,7 @@
 <link rel="preload" href="../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/components.css">
+<link rel="stylesheet" href="../assets/css/site-credit.css">
 <link rel="stylesheet" href="../assets/css/header-tools.css">
 <link rel="stylesheet" href="../assets/css/styles.css">
 <link rel="stylesheet" href="../assets/css/offer-panel.css">
@@ -138,27 +139,38 @@
       <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
       Carrer del Col·legi, 35, Loc 20 · Vilanova i la Geltrú
     </p>
-    <nav class="langs" aria-label="Idioma">
-      
-      <a class="langs__link" href="../" hreflang="ca" lang="ca">
-        <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#fcdd09"/><g fill="#da121a"><rect y="1.7778" width="24" height="1.7778"/><rect y="5.3334" width="24" height="1.7778"/><rect y="8.889" width="24" height="1.7778"/><rect y="12.4446" width="24" height="1.7778"/></g></svg></span>
-        <span class="langs__code">ca</span>
-        <span class="sr-only">Català</span>
-      </a>
-      
-      <a class="langs__link" href="../es/" hreflang="es" lang="es" aria-current="true">
+    <!-- Language switch: closed it shows the current language's flag;
+         opening it lists the others. Markup owned by the shared
+         component (site-components/components.css). -->
+    <details class="langs" data-langs>
+      <summary class="langs__toggle">
         <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#c60b1e"/><rect y="4" width="24" height="8" fill="#ffc400"/></svg></span>
         <span class="langs__code">es</span>
-        <span class="sr-only">Español</span>
-      </a>
-      
-      <a class="langs__link" href="../en/" hreflang="en" lang="en">
-        <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#00247d"/><path d="M0 0 24 16M24 0 0 16" stroke="#fff" stroke-width="3.2"/><path d="M0 0 24 16M24 0 0 16" stroke="#cf142b" stroke-width="1.6"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="5.2"/><path d="M12 0v16M0 8h24" stroke="#cf142b" stroke-width="3"/></svg></span>
-        <span class="langs__code">en</span>
-        <span class="sr-only">English</span>
-      </a>
-      
-    </nav>
+        <svg class="langs__chevron" viewBox="0 0 8 5" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false"><path d="M.8.9 4 4.1 7.2.9"/></svg>
+        <span class="sr-only">Idioma</span>
+      </summary>
+      <nav class="langs__menu" aria-label="Idioma">
+        
+        <a class="langs__link" href="../" hreflang="ca" lang="ca">
+          <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#fcdd09"/><g fill="#da121a"><rect y="1.7778" width="24" height="1.7778"/><rect y="5.3334" width="24" height="1.7778"/><rect y="8.889" width="24" height="1.7778"/><rect y="12.4446" width="24" height="1.7778"/></g></svg></span>
+          <span class="langs__code">ca</span>
+          <span class="langs__name">Català</span>
+        </a>
+        
+        <a class="langs__link" href="../es/" hreflang="es" lang="es" aria-current="true">
+          <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#c60b1e"/><rect y="4" width="24" height="8" fill="#ffc400"/></svg></span>
+          <span class="langs__code">es</span>
+          <span class="langs__name">Español</span>
+        </a>
+        
+        <a class="langs__link" href="../en/" hreflang="en" lang="en">
+          <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#00247d"/><path d="M0 0 24 16M24 0 0 16" stroke="#fff" stroke-width="3.2"/><path d="M0 0 24 16M24 0 0 16" stroke="#cf142b" stroke-width="1.6"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="5.2"/><path d="M12 0v16M0 8h24" stroke="#cf142b" stroke-width="3"/></svg></span>
+          <span class="langs__code">en</span>
+          <span class="langs__name">English</span>
+        </a>
+        
+      </nav>
+    </details>
   </div>
 </div>
 
@@ -545,6 +557,7 @@
       <p>Este sitio no recoge datos personales más allá de las cookies que aceptes.</p>
       <p>© <span id="year">2026</span> Esencia Men Studio. Todos los derechos reservados.</p>
     </div>
+    <p class="sm-credit">© <span class="sm-credit__year">2026</span> Data Rellie S.L. <a href="https://www.vilanovailageltru.info/" target="_blank" rel="noopener">https://www.vilanovailageltru.info/</a></p>
   </div>
 </footer>
 
