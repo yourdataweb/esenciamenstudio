@@ -1,192 +1,191 @@
 {
- "locale": "es",
- "htmlLang": "es",
- "ogLocale": "es_ES",
- "pathPrefix": "../",
- "countryName": "España",
- "brand": {
-  "sub": "Barbería · Vilanova i la Geltrú"
- },
- "meta": {
-  "title": "Esencia Men Studio · Barbería en Vilanova i la Geltrú",
-  "description": "Barbería en la calle del Col·legi, 35, en el centro de Vilanova i la Geltrú. Corte, barba y afeitado clásico con cita previa. Llama o escribe por WhatsApp: 722 38 84 02.",
-  "ogAlt": "Esencia Men Studio, barbería en el centro de Vilanova i la Geltrú"
- },
- "nav": {
-  "ofici": "El oficio",
-  "serveis": "Servicios",
-  "opinions": "Opiniones",
-  "visita": "Visítanos",
-  "skip": "Ve al contenido principal",
-  "label": "Navegación principal"
- },
- "hero": {
-  "eyebrow": "Calle del Col·legi, 35 · Centro de Vilanova",
-  "title": "Cortes hechos a mano, sin prisa",
-  "subtitle": "Una barbería de barrio con tres sillas en el centro de Vilanova. Escuchamos qué quieres, lo hacemos bien y te explicamos cómo mantenerlo en casa. Fede, Natan y Sergio están ahí cada día.",
-  "ctaWhatsapp": "Escribe por WhatsApp",
-  "ratingReviews": "opiniones en Google",
-  "ratingOnGoogle": "en Google",
-  "factWhereLabel": "Dónde estamos",
-  "factPhoneLabel": "Teléfono",
-  "factCardLabel": "Pago",
-  "factCardValue": "Tarjeta, móvil o efectivo",
-  "factAccessLabel": "Acceso",
-  "factAccessValue": "Entrada accesible con silla de ruedas",
-  "photoAlt": "Interior de la barbería Esencia Men Studio, en Vilanova i la Geltrú",
-  "photoCredit": "Foto"
- },
- "about": {
-  "eyebrow": "El oficio",
-  "title": "Tres barberos, una forma de trabajar",
-  "lead": "Esencia Men Studio es una barbería en la calle del Col·legi, a dos minutos de la plaza. Trabaja con clientes del barrio que vuelven cada tres o cuatro semanas, y con quien viene de fuera porque se lo han recomendado.",
-  "body1": "Lo que más se repite cuando alguien habla de esta barbería no es el local ni el precio: es que se toman el tiempo que hace falta. Primero se escucha cómo llevas el pelo, qué te gusta y cuánto tiempo quieres dedicarle cada mañana. Después se corta, con tijera y máquina, en el orden que pide tu pelo.",
-  "body2": "Tres barberos, cada uno con su estilo, y la misma exigencia: que salgas por la misma puerta por la que entraste, pero con un corte que aguante bien las próximas semanas. Si algo no te convence, se dice y se repasa: es más fácil arreglarlo aquí que en casa.",
-  "pullquote": "Lo que más se repite en las opiniones: se toman el tiempo que hace falta, y el resultado se nota."
- },
- "steps": {
-  "items": {
-   "escoltar": {
-    "title": "Escuchar",
-    "text": "Antes del primer corte preguntamos cómo llevas el pelo, qué te gusta y cuánto tiempo quieres dedicarle cada mañana."
-   },
-   "tallar": {
-    "title": "Cortar",
-    "text": "Tijera, máquina y navaja, en el orden que pide tu pelo. Sin prisa y sin acabar con un corte que no habías pedido."
-   },
-   "acabar": {
-    "title": "Acabar",
-    "text": "Repaso del cuello, producto y una explicación clara de cómo mantener el corte en casa hasta la próxima visita."
-   }
+  "locale": "es",
+  "htmlLang": "es",
+  "ogLocale": "es_ES",
+  "pathPrefix": "../",
+  "countryName": "España",
+  "brand": {
+    "sub": "Barbería · Vilanova i la Geltrú"
+  },
+  "meta": {
+    "title": "Esencia Men Studio · Barbería en Vilanova i la Geltrú",
+    "description": "Barbería en la calle del Col·legi, 35, en el centro de Vilanova i la Geltrú. Corte, barba y afeitado clásico con cita previa. Llama o escribe por WhatsApp: 722 38 84 02.",
+    "ogAlt": "Esencia Men Studio, barbería en el centro de Vilanova i la Geltrú"
+  },
+  "nav": {
+    "ofici": "El oficio",
+    "serveis": "Servicios",
+    "opinions": "Opiniones",
+    "visita": "Visítanos",
+    "skip": "Ve al contenido principal",
+    "label": "Navegación principal"
+  },
+  "hero": {
+    "eyebrow": "Calle del Col·legi, 35 · Centro de Vilanova",
+    "title": "Cortes hechos a mano, sin prisa",
+    "subtitle": "Una barbería de barrio con tres sillas en el centro de Vilanova. Escuchamos qué quieres, lo hacemos bien y te explicamos cómo mantenerlo en casa. Fede, Natan y Sergio están ahí cada día.",
+    "ctaWhatsapp": "Escribe por WhatsApp",
+    "ratingReviews": "opiniones en Google",
+    "ratingOnGoogle": "en Google",
+    "factWhereLabel": "Dónde estamos",
+    "factPhoneLabel": "Teléfono",
+    "factCardLabel": "Pago",
+    "factCardValue": "Tarjeta, móvil o efectivo",
+    "factAccessLabel": "Acceso",
+    "factAccessValue": "Entrada accesible con silla de ruedas",
+    "photoAlt": "Interior de la barbería Esencia Men Studio, en Vilanova i la Geltrú",
+    "photoCredit": "Foto"
+  },
+  "about": {
+    "eyebrow": "El oficio",
+    "title": "Tres barberos, una forma de trabajar",
+    "lead": "Esencia Men Studio es una barbería en la calle del Col·legi, a dos minutos de la plaza. Trabaja con clientes del barrio que vuelven cada tres o cuatro semanas, y con quien viene de fuera porque se lo han recomendado.",
+    "body1": "Lo que más se repite cuando alguien habla de esta barbería no es el local ni el precio: es que se toman el tiempo que hace falta. Primero se escucha cómo llevas el pelo, qué te gusta y cuánto tiempo quieres dedicarle cada mañana. Después se corta, con tijera y máquina, en el orden que pide tu pelo.",
+    "body2": "Tres barberos, cada uno con su estilo, y la misma exigencia: que salgas por la misma puerta por la que entraste, pero con un corte que aguante bien las próximas semanas. Si algo no te convence, se dice y se repasa: es más fácil arreglarlo aquí que en casa.",
+    "pullquote": "Lo que más se repite en las opiniones: se toman el tiempo que hace falta, y el resultado se nota."
+  },
+  "steps": {
+    "items": {
+      "escoltar": {
+        "title": "Escuchar",
+        "text": "Antes del primer corte preguntamos cómo llevas el pelo, qué te gusta y cuánto tiempo quieres dedicarle cada mañana."
+      },
+      "tallar": {
+        "title": "Cortar",
+        "text": "Tijera, máquina y navaja, en el orden que pide tu pelo. Sin prisa y sin acabar con un corte que no habías pedido."
+      },
+      "acabar": {
+        "title": "Acabar",
+        "text": "Repaso del cuello, producto y una explicación clara de cómo mantener el corte en casa hasta la próxima visita."
+      }
+    }
+  },
+  "features": {
+    "eyebrow": "Servicios",
+    "title": "Lo que hacemos en la silla",
+    "lead": "Corte, barba y afeitado. Ni más ni menos: lo que sabemos hacer bien y lo que la gente del barrio viene a buscar.",
+    "note": "Los precios se consultan en la barbería o por teléfono. Pago con tarjeta, móvil o efectivo.",
+    "items": {
+      "tall": {
+        "title": "Corte de pelo",
+        "text": "Corte personalizado con tijera y máquina, adaptado a la forma de la cara y al tiempo que quieres dedicarle cada mañana."
+      },
+      "barba": {
+        "title": "Arreglo de barba",
+        "text": "Perfilado, recorte e hidratación con navaja y productos que no irritan la piel."
+      },
+      "afaitat": {
+        "title": "Afeitado clásico",
+        "text": "Afeitado con navaja, toalla caliente y masaje final. El ritual de siempre, hecho con calma."
+      },
+      "nens": {
+        "title": "Cortes para los pequeños",
+        "text": "Primeros cortes sin prisas ni llantos. Los niños son bienvenidos y se lo pasan bien."
+      },
+      "productes": {
+        "title": "Productos de casa",
+        "text": "Las ceras, aceites y champús que usamos son los mismos que puedes llevarte a casa."
+      },
+      "reserva": {
+        "title": "Con cita previa",
+        "text": "Llama o escribe por WhatsApp y te damos hora. Así no esperas y nosotros no te hacemos correr."
+      }
+    }
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "Cinco estrellas, 147 veces",
+    "lead": "Lo que dice la gente que ya se sienta ahí cada mes.",
+    "reviewsWord": "opiniones",
+    "onGoogle": "en Google",
+    "readAll": "Lee todas las opiniones en Google",
+    "starsLabel": "{n}/5",
+    "items": {
+      "lee": {
+        "text": "¡Buenos barberos! Vivo en Vilanova después de años en Barcelona y este sitio está al nivel de los mejores de la ciudad, si no por encima. Se toman el tiempo que hace falta y les gusta el oficio.",
+        "author": "Lee Farrington",
+        "meta": "hace un año",
+        "stars": 5
+      },
+      "alberto": {
+        "text": "Soy cliente de Sergio desde hace más de tres años y no podría estar más contento. El equipo es muy amable, profesional, y trata a cada cliente con una atención de verdad.",
+        "author": "Alberto S",
+        "meta": "hace un año",
+        "stars": 5
+      },
+      "jordi": {
+        "text": "Voy desde el primer día. El trato siempre ha sido de diez: buenos profesionales, atención al detalle y un ambiente muy agradable. Fede, Natan y Sergio escuchan qué quieres y cuidan cada detalle.",
+        "author": "Jordi Suriol",
+        "meta": "hace 2 meses",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Visítanos",
+    "title": "Calle del Col·legi, 35",
+    "lead": "Estamos en el centro de Vilanova, a pie de la plaza. Llámanos, escríbenos o pásate a vernos.",
+    "addressLabel": "Dirección",
+    "phoneLabel": "Teléfono",
+    "phoneMobileNote": "Móvil y WhatsApp: te respondemos el mismo día.",
+    "phoneNote": "Llámanos para pedir cita.",
+    "listLabel": "Ficha de Google",
+    "listValue": "Ver la ficha y las opiniones",
+    "listNote": "Dirección, fotos y reseñas actualizadas en el mapa.",
+    "plusCodeLabel": "Plus code",
+    "whatsappLabel": "Escribir por WhatsApp",
+    "directionsLabel": "Cómo llegar",
+    "mapNote": "El mapa se carga cuando aceptas las cookies.",
+    "mapLoad": "Cargar el mapa",
+    "mapTitle": "Mapa con la ubicación de Esencia Men Studio"
+  },
+  "footer": {
+    "tagline": "Barbería en el centro de Vilanova i la Geltrú. Corte, barba y afeitado con cita previa.",
+    "navTitle": "Secciones",
+    "contactTitle": "Contacto",
+    "legalTitle": "Información",
+    "legal": "Este sitio no recoge datos personales más allá de las cookies que aceptes.",
+    "rights": "Todos los derechos reservados.",
+    "googleListing": "Ficha en Google"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "text": "Usamos cookies para saber cuántas personas visitan el sitio y qué páginas miran. Si aceptas, también cargamos el mapa de Google. Puedes decir que no y el sitio funciona igual.",
+    "reject": "Solo esenciales",
+    "accept": "Aceptar"
+  },
+  "a11y": {
+    "langSwitch": "Idioma",
+    "menuToggle": "Abre el menú"
+  },
+  "offer": {
+    "kicker": "La hemos hecho a medida para tu negocio",
+    "title": "Solo tienes que decidir si la quieres.",
+    "lead": "",
+    "priceWasLabel": "Hacerla desde cero",
+    "priceWas": "800 – 1.800 € + mantenimiento",
+    "priceNowLabel": "Con nosotros",
+    "priceNow": "120 €",
+    "priceNowNote": "al año + IVA",
+    "priceEquiv": "",
+    "features": [
+      "Subdominio y hosting incluido",
+      "En catalán, castellano e inglés",
+      "Diseñado para móvil, tableta y ordenador",
+      "Con una selección de las mejores reseñas de tus clientes en Google"
+    ],
+    "until": "En línea hasta el",
+    "days": "Quedan {n} días",
+    "cta": "Me la quedo",
+    "ctaPhone": "Llama y quédate con ella",
+    "ctaMail": "Escríbenos y quédate con ella",
+    "contact": "Habla con alguien del equipo",
+    "call": "Llámanos",
+    "close": "Cerrar",
+    "pill": "¿Qué pasa con esta web?",
+    "foot": "{terms}",
+    "termsLabel": "Condiciones",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Tu web por"
   }
- },
- "features": {
-  "eyebrow": "Servicios",
-  "title": "Lo que hacemos en la silla",
-  "lead": "Corte, barba y afeitado. Ni más ni menos: lo que sabemos hacer bien y lo que la gente del barrio viene a buscar.",
-  "note": "Los precios se consultan en la barbería o por teléfono. Pago con tarjeta, móvil o efectivo.",
-  "items": {
-   "tall": {
-    "title": "Corte de pelo",
-    "text": "Corte personalizado con tijera y máquina, adaptado a la forma de la cara y al tiempo que quieres dedicarle cada mañana."
-   },
-   "barba": {
-    "title": "Arreglo de barba",
-    "text": "Perfilado, recorte e hidratación con navaja y productos que no irritan la piel."
-   },
-   "afaitat": {
-    "title": "Afeitado clásico",
-    "text": "Afeitado con navaja, toalla caliente y masaje final. El ritual de siempre, hecho con calma."
-   },
-   "nens": {
-    "title": "Cortes para los pequeños",
-    "text": "Primeros cortes sin prisas ni llantos. Los niños son bienvenidos y se lo pasan bien."
-   },
-   "productes": {
-    "title": "Productos de casa",
-    "text": "Las ceras, aceites y champús que usamos son los mismos que puedes llevarte a casa."
-   },
-   "reserva": {
-    "title": "Con cita previa",
-    "text": "Llama o escribe por WhatsApp y te damos hora. Así no esperas y nosotros no te hacemos correr."
-   }
-  }
- },
- "reviews": {
-  "eyebrow": "Opiniones",
-  "title": "Cinco estrellas, 147 veces",
-  "lead": "Lo que dice la gente que ya se sienta ahí cada mes.",
-  "reviewsWord": "opiniones",
-  "onGoogle": "en Google",
-  "readAll": "Lee todas las opiniones en Google",
-  "starsLabel": "{n}/5",
-  "items": {
-   "lee": {
-    "text": "¡Buenos barberos! Vivo en Vilanova después de años en Barcelona y este sitio está al nivel de los mejores de la ciudad, si no por encima. Se toman el tiempo que hace falta y les gusta el oficio.",
-    "author": "Lee Farrington",
-    "meta": "hace un año",
-    "stars": 5
-   },
-   "alberto": {
-    "text": "Soy cliente de Sergio desde hace más de tres años y no podría estar más contento. El equipo es muy amable, profesional, y trata a cada cliente con una atención de verdad.",
-    "author": "Alberto S",
-    "meta": "hace un año",
-    "stars": 5
-   },
-   "jordi": {
-    "text": "Voy desde el primer día. El trato siempre ha sido de diez: buenos profesionales, atención al detalle y un ambiente muy agradable. Fede, Natan y Sergio escuchan qué quieres y cuidan cada detalle.",
-    "author": "Jordi Suriol",
-    "meta": "hace 2 meses",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Visítanos",
-  "title": "Calle del Col·legi, 35",
-  "lead": "Estamos en el centro de Vilanova, a pie de la plaza. Llámanos, escríbenos o pásate a vernos.",
-  "addressLabel": "Dirección",
-  "phoneLabel": "Teléfono",
-  "phoneMobileNote": "Móvil y WhatsApp: te respondemos el mismo día.",
-  "phoneNote": "Llámanos para pedir cita.",
-  "listLabel": "Ficha de Google",
-  "listValue": "Ver la ficha y las opiniones",
-  "listNote": "Dirección, fotos y reseñas actualizadas en el mapa.",
-  "plusCodeLabel": "Plus code",
-  "whatsappLabel": "Escribir por WhatsApp",
-  "directionsLabel": "Cómo llegar",
-  "mapNote": "El mapa se carga cuando aceptas las cookies.",
-  "mapLoad": "Cargar el mapa",
-  "mapTitle": "Mapa con la ubicación de Esencia Men Studio"
- },
- "footer": {
-  "tagline": "Barbería en el centro de Vilanova i la Geltrú. Corte, barba y afeitado con cita previa.",
-  "navTitle": "Secciones",
-  "contactTitle": "Contacto",
-  "legalTitle": "Información",
-  "legal": "Este sitio no recoge datos personales más allá de las cookies que aceptes.",
-  "rights": "Todos los derechos reservados.",
-  "googleListing": "Ficha en Google"
- },
- "cookies": {
-  "policy": "Cookies",
-  "text": "Usamos cookies para saber cuántas personas visitan el sitio y qué páginas miran. Si aceptas, también cargamos el mapa de Google. Puedes decir que no y el sitio funciona igual.",
-  "reject": "Solo esenciales",
-  "accept": "Aceptar"
- },
- "a11y": {
-  "langSwitch": "Idioma",
-  "menuToggle": "Abre el menú"
- },
- "offer": {
-  "kicker": "La hemos hecho a medida para tu negocio",
-  "title": "Solo tienes que decidir si la quieres.",
-  "lead": "",
-  "priceWasLabel": "Hacerla desde cero",
-  "priceWas": "800 – 1.800 € + mantenimiento",
-  "priceNowLabel": "Con nosotros",
-  "priceNow": "120 €",
-  "priceNowNote": "al año + IVA",
-  "priceEquiv": "Son 10 € al mes, todo incluido.",
-  "features": [
-   "Tu dirección, tu teléfono y tu horario, tal como son",
-   "Tus opiniones de Google, sin inventar ninguna",
-   "En catalán, castellano e inglés",
-   "Subdominio y hosting incluido",
-   "Diseñado para móvil, tableta y ordenador"
-  ],
-  "until": "En línea hasta el",
-  "days": "Quedan {n} días",
-  "cta": "Me la quedo",
-  "ctaPhone": "Llama y quédate con ella",
-  "ctaMail": "Escríbenos y quédate con ella",
-  "contact": "Habla con alguien del equipo",
-  "call": "Llámanos",
-  "close": "Cerrar",
-  "pill": "¿Qué pasa con esta web?",
-  "foot": "{terms}",
-  "termsLabel": "Condiciones",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Tu web por"
- }
 }

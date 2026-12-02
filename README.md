@@ -40,7 +40,6 @@ src/i18n/{ca,es,en}.json   all copy, per locale
 src/components.lock        pinned version and hashes of the shared components
 scripts/build.mjs          renders the locale pages + sitemap, robots, llms.txt, manifest
 scripts/assets.mjs         app icons and the Open Graph image
-scripts/card.mjs           handover card, 10.5 x 14.5 cm @ 300 dpi
 scripts/sync-shared.mjs    vendors components.css / components.js and pins their hashes
 scripts/verify.mjs         headless checks against the built output
 assets/css/components.css  shared UI: language switch, skip link, reveal (vendored)
@@ -49,7 +48,6 @@ assets/js/components.js    shared behaviour: drawer, consent gate (vendored)
 assets/js/main.js          site-local behaviour only
 assets/fonts/              self-hosted Fraunces and Inter (woff2 subsets)
 assets/img/                mark, icons, hero photo, OG image
-assets/photos/handover.png handover card with a QR to the live site
 .github/workflows/         deploy to S3 on push to main
 ```
 
@@ -60,7 +58,6 @@ Requires Node 20+ and `puppeteer` for the asset scripts.
 ```bash
 node scripts/build.mjs     # render the locale pages
 node scripts/assets.mjs    # regenerate icons and og-image.jpg
-node scripts/card.mjs      # regenerate the handover card
 node scripts/verify.mjs    # headless verification of the built output
 ```
 

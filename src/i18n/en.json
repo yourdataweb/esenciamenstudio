@@ -1,192 +1,191 @@
 {
- "locale": "en",
- "htmlLang": "en",
- "ogLocale": "en_GB",
- "pathPrefix": "../",
- "countryName": "Spain",
- "brand": {
-  "sub": "Barbershop · Vilanova i la Geltrú"
- },
- "meta": {
-  "title": "Esencia Men Studio · Barbershop in Vilanova i la Geltrú",
-  "description": "Barbershop on Carrer del Col·legi, 35, in central Vilanova i la Geltrú. Cuts, beards and classic shaves by appointment. Call or message on WhatsApp: 722 38 84 02.",
-  "ogAlt": "Esencia Men Studio, a barbershop in central Vilanova i la Geltrú"
- },
- "nav": {
-  "ofici": "The craft",
-  "serveis": "Services",
-  "opinions": "Reviews",
-  "visita": "Find us",
-  "skip": "Skip to main content",
-  "label": "Primary navigation"
- },
- "hero": {
-  "eyebrow": "Carrer del Col·legi, 35 · Central Vilanova",
-  "title": "Cuts by hand, without the rush",
-  "subtitle": "A neighbourhood barbershop with three chairs in central Vilanova. We listen to what you want, do it properly, and tell you how to keep it at home. Fede, Natan and Sergio are there every day.",
-  "ctaWhatsapp": "Message on WhatsApp",
-  "ratingReviews": "Google reviews",
-  "ratingOnGoogle": "on Google",
-  "factWhereLabel": "Where we are",
-  "factPhoneLabel": "Phone",
-  "factCardLabel": "Payment",
-  "factCardValue": "Card, phone or cash",
-  "factAccessLabel": "Access",
-  "factAccessValue": "Step-free entrance, wheelchair accessible",
-  "photoAlt": "Inside Esencia Men Studio barbershop in Vilanova i la Geltrú",
-  "photoCredit": "Photo"
- },
- "about": {
-  "eyebrow": "The craft",
-  "title": "Three barbers, one way of working",
-  "lead": "Esencia Men Studio is a barbershop on Carrer del Col·legi, two minutes from the square. It serves neighbours who come back every three or four weeks, and people from further out who were sent by a friend.",
-  "body1": "What comes up most when people talk about this shop is not the room or the price: it is that they take the time it needs. First they ask how you wear your hair, what you like, and how long you want to spend on it each morning. Then they cut, with scissors and clippers, in the order your hair asks for.",
-  "body2": "Three barbers, each with their own style, and the same standard: you should walk out the same door you came in by, with a cut that still holds up weeks later. If something is not right, say so and it gets fixed — easier here than at home.",
-  "pullquote": "What comes up again and again in the reviews: they take the time it needs, and you can see it in the result."
- },
- "steps": {
-  "items": {
-   "escoltar": {
-    "title": "Listen",
-    "text": "Before the first cut we ask how you wear your hair, what you like, and how long you want to spend on it each morning."
-   },
-   "tallar": {
-    "title": "Cut",
-    "text": "Scissors, clippers and razor, in the order your hair asks for. No rush, and no cut you did not ask for."
-   },
-   "acabar": {
-    "title": "Finish",
-    "text": "Neckline tidied, product applied, and a clear explanation of how to keep the cut at home until the next visit."
-   }
+  "locale": "en",
+  "htmlLang": "en",
+  "ogLocale": "en_GB",
+  "pathPrefix": "../",
+  "countryName": "Spain",
+  "brand": {
+    "sub": "Barbershop · Vilanova i la Geltrú"
+  },
+  "meta": {
+    "title": "Esencia Men Studio · Barbershop in Vilanova i la Geltrú",
+    "description": "Barbershop on Carrer del Col·legi, 35, in central Vilanova i la Geltrú. Cuts, beards and classic shaves by appointment. Call or message on WhatsApp: 722 38 84 02.",
+    "ogAlt": "Esencia Men Studio, a barbershop in central Vilanova i la Geltrú"
+  },
+  "nav": {
+    "ofici": "The craft",
+    "serveis": "Services",
+    "opinions": "Reviews",
+    "visita": "Find us",
+    "skip": "Skip to main content",
+    "label": "Primary navigation"
+  },
+  "hero": {
+    "eyebrow": "Carrer del Col·legi, 35 · Central Vilanova",
+    "title": "Cuts by hand, without the rush",
+    "subtitle": "A neighbourhood barbershop with three chairs in central Vilanova. We listen to what you want, do it properly, and tell you how to keep it at home. Fede, Natan and Sergio are there every day.",
+    "ctaWhatsapp": "Message on WhatsApp",
+    "ratingReviews": "Google reviews",
+    "ratingOnGoogle": "on Google",
+    "factWhereLabel": "Where we are",
+    "factPhoneLabel": "Phone",
+    "factCardLabel": "Payment",
+    "factCardValue": "Card, phone or cash",
+    "factAccessLabel": "Access",
+    "factAccessValue": "Step-free entrance, wheelchair accessible",
+    "photoAlt": "Inside Esencia Men Studio barbershop in Vilanova i la Geltrú",
+    "photoCredit": "Photo"
+  },
+  "about": {
+    "eyebrow": "The craft",
+    "title": "Three barbers, one way of working",
+    "lead": "Esencia Men Studio is a barbershop on Carrer del Col·legi, two minutes from the square. It serves neighbours who come back every three or four weeks, and people from further out who were sent by a friend.",
+    "body1": "What comes up most when people talk about this shop is not the room or the price: it is that they take the time it needs. First they ask how you wear your hair, what you like, and how long you want to spend on it each morning. Then they cut, with scissors and clippers, in the order your hair asks for.",
+    "body2": "Three barbers, each with their own style, and the same standard: you should walk out the same door you came in by, with a cut that still holds up weeks later. If something is not right, say so and it gets fixed — easier here than at home.",
+    "pullquote": "What comes up again and again in the reviews: they take the time it needs, and you can see it in the result."
+  },
+  "steps": {
+    "items": {
+      "escoltar": {
+        "title": "Listen",
+        "text": "Before the first cut we ask how you wear your hair, what you like, and how long you want to spend on it each morning."
+      },
+      "tallar": {
+        "title": "Cut",
+        "text": "Scissors, clippers and razor, in the order your hair asks for. No rush, and no cut you did not ask for."
+      },
+      "acabar": {
+        "title": "Finish",
+        "text": "Neckline tidied, product applied, and a clear explanation of how to keep the cut at home until the next visit."
+      }
+    }
+  },
+  "features": {
+    "eyebrow": "Services",
+    "title": "What happens in the chair",
+    "lead": "Cuts, beards and shaves. Nothing more: what we do well, and what people round here come in for.",
+    "note": "Prices are quoted in the shop or over the phone. Card, phone or cash.",
+    "items": {
+      "tall": {
+        "title": "Haircut",
+        "text": "A cut shaped with scissors and clippers to suit your face and the time you want to spend on it each morning."
+      },
+      "barba": {
+        "title": "Beard trim",
+        "text": "Shaped, trimmed and conditioned with a razor and products that do not irritate the skin."
+      },
+      "afaitat": {
+        "title": "Classic shave",
+        "text": "Razor shave with a hot towel and a finishing massage. The old ritual, done unhurried."
+      },
+      "nens": {
+        "title": "Cuts for children",
+        "text": "First haircuts without the rush or the tears. Children are welcome, and they enjoy it."
+      },
+      "productes": {
+        "title": "Products to take home",
+        "text": "The waxes, oils and shampoos we use in the chair are the same ones you can buy to use at home."
+      },
+      "reserva": {
+        "title": "By appointment",
+        "text": "Call or message on WhatsApp and we will give you a time. No queue for you, no scramble for us."
+      }
+    }
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "Five stars, 147 times over",
+    "lead": "What the people who sit here every month have to say.",
+    "reviewsWord": "reviews",
+    "onGoogle": "on Google",
+    "readAll": "Read all the reviews on Google",
+    "starsLabel": "{n}/5",
+    "items": {
+      "lee": {
+        "text": "Great barbers! I live in Vilanova now after years in Barcelona, and this is as good as the best in the city, if not better. They take their time and they love the craft.",
+        "author": "Lee Farrington",
+        "meta": "a year ago",
+        "stars": 5
+      },
+      "alberto": {
+        "text": "I have been Sergio's client for over three years and I could not be happier. The team is friendly and professional, and they treat every client with genuine care.",
+        "author": "Alberto S",
+        "meta": "a year ago",
+        "stars": 5
+      },
+      "jordi": {
+        "text": "I have been going since day one. The service has always been a ten: good professionals, attention to detail and a really pleasant atmosphere. Fede, Natan and Sergio listen to what you want and look after every detail.",
+        "author": "Jordi Suriol",
+        "meta": "2 months ago",
+        "stars": 5
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Find us",
+    "title": "Carrer del Col·legi, 35",
+    "lead": "We are in central Vilanova, a step off the square. Call us, message us, or just come by.",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "phoneMobileNote": "Mobile and WhatsApp: we answer the same day.",
+    "phoneNote": "Call us to book a time.",
+    "listLabel": "Google listing",
+    "listValue": "See the listing and reviews",
+    "listNote": "Address, photos and reviews kept up to date on the map.",
+    "plusCodeLabel": "Plus code",
+    "whatsappLabel": "Message on WhatsApp",
+    "directionsLabel": "Get directions",
+    "mapNote": "The map loads once you accept cookies.",
+    "mapLoad": "Load the map",
+    "mapTitle": "Map showing the location of Esencia Men Studio"
+  },
+  "footer": {
+    "tagline": "A barbershop in central Vilanova i la Geltrú. Cuts, beards and shaves by appointment.",
+    "navTitle": "Sections",
+    "contactTitle": "Contact",
+    "legalTitle": "Information",
+    "legal": "This site collects no personal data beyond the cookies you accept.",
+    "rights": "All rights reserved.",
+    "googleListing": "Google listing"
+  },
+  "cookies": {
+    "policy": "Cookies",
+    "text": "We use cookies to see how many people visit the site and which pages they read. If you accept, we also load the Google map. You can decline and the site works just the same.",
+    "reject": "Essential only",
+    "accept": "Accept"
+  },
+  "a11y": {
+    "langSwitch": "Language",
+    "menuToggle": "Open the menu"
+  },
+  "offer": {
+    "kicker": "Made to measure for your business",
+    "title": "You only have to decide whether you want it.",
+    "lead": "",
+    "priceWasLabel": "Built from scratch",
+    "priceWas": "€800 – 1,800 + maintenance",
+    "priceNowLabel": "With us",
+    "priceNow": "€120",
+    "priceNowNote": "a year + VAT",
+    "priceEquiv": "",
+    "features": [
+      "Subdomain and hosting included",
+      "In Catalan, Spanish and English",
+      "Designed for mobile, tablet and desktop",
+      "With a selection of your customers' best Google reviews"
+    ],
+    "until": "Online until",
+    "days": "{n} days left",
+    "cta": "I'll keep it",
+    "ctaPhone": "Call and claim it",
+    "ctaMail": "Write and claim it",
+    "contact": "Talk to someone on the team",
+    "call": "Call us",
+    "close": "Close",
+    "pill": "What happens to this site?",
+    "foot": "{terms}",
+    "termsLabel": "Terms",
+    "termsHref": "https://websites.datarellie.com/conditions.html",
+    "barLead": "Your website for"
   }
- },
- "features": {
-  "eyebrow": "Services",
-  "title": "What happens in the chair",
-  "lead": "Cuts, beards and shaves. Nothing more: what we do well, and what people round here come in for.",
-  "note": "Prices are quoted in the shop or over the phone. Card, phone or cash.",
-  "items": {
-   "tall": {
-    "title": "Haircut",
-    "text": "A cut shaped with scissors and clippers to suit your face and the time you want to spend on it each morning."
-   },
-   "barba": {
-    "title": "Beard trim",
-    "text": "Shaped, trimmed and conditioned with a razor and products that do not irritate the skin."
-   },
-   "afaitat": {
-    "title": "Classic shave",
-    "text": "Razor shave with a hot towel and a finishing massage. The old ritual, done unhurried."
-   },
-   "nens": {
-    "title": "Cuts for children",
-    "text": "First haircuts without the rush or the tears. Children are welcome, and they enjoy it."
-   },
-   "productes": {
-    "title": "Products to take home",
-    "text": "The waxes, oils and shampoos we use in the chair are the same ones you can buy to use at home."
-   },
-   "reserva": {
-    "title": "By appointment",
-    "text": "Call or message on WhatsApp and we will give you a time. No queue for you, no scramble for us."
-   }
-  }
- },
- "reviews": {
-  "eyebrow": "Reviews",
-  "title": "Five stars, 147 times over",
-  "lead": "What the people who sit here every month have to say.",
-  "reviewsWord": "reviews",
-  "onGoogle": "on Google",
-  "readAll": "Read all the reviews on Google",
-  "starsLabel": "{n}/5",
-  "items": {
-   "lee": {
-    "text": "Great barbers! I live in Vilanova now after years in Barcelona, and this is as good as the best in the city, if not better. They take their time and they love the craft.",
-    "author": "Lee Farrington",
-    "meta": "a year ago",
-    "stars": 5
-   },
-   "alberto": {
-    "text": "I have been Sergio's client for over three years and I could not be happier. The team is friendly and professional, and they treat every client with genuine care.",
-    "author": "Alberto S",
-    "meta": "a year ago",
-    "stars": 5
-   },
-   "jordi": {
-    "text": "I have been going since day one. The service has always been a ten: good professionals, attention to detail and a really pleasant atmosphere. Fede, Natan and Sergio listen to what you want and look after every detail.",
-    "author": "Jordi Suriol",
-    "meta": "2 months ago",
-    "stars": 5
-   }
-  }
- },
- "contact": {
-  "eyebrow": "Find us",
-  "title": "Carrer del Col·legi, 35",
-  "lead": "We are in central Vilanova, a step off the square. Call us, message us, or just come by.",
-  "addressLabel": "Address",
-  "phoneLabel": "Phone",
-  "phoneMobileNote": "Mobile and WhatsApp: we answer the same day.",
-  "phoneNote": "Call us to book a time.",
-  "listLabel": "Google listing",
-  "listValue": "See the listing and reviews",
-  "listNote": "Address, photos and reviews kept up to date on the map.",
-  "plusCodeLabel": "Plus code",
-  "whatsappLabel": "Message on WhatsApp",
-  "directionsLabel": "Get directions",
-  "mapNote": "The map loads once you accept cookies.",
-  "mapLoad": "Load the map",
-  "mapTitle": "Map showing the location of Esencia Men Studio"
- },
- "footer": {
-  "tagline": "A barbershop in central Vilanova i la Geltrú. Cuts, beards and shaves by appointment.",
-  "navTitle": "Sections",
-  "contactTitle": "Contact",
-  "legalTitle": "Information",
-  "legal": "This site collects no personal data beyond the cookies you accept.",
-  "rights": "All rights reserved.",
-  "googleListing": "Google listing"
- },
- "cookies": {
-  "policy": "Cookies",
-  "text": "We use cookies to see how many people visit the site and which pages they read. If you accept, we also load the Google map. You can decline and the site works just the same.",
-  "reject": "Essential only",
-  "accept": "Accept"
- },
- "a11y": {
-  "langSwitch": "Language",
-  "menuToggle": "Open the menu"
- },
- "offer": {
-  "kicker": "Made to measure for your business",
-  "title": "You only have to decide whether you want it.",
-  "lead": "",
-  "priceWasLabel": "Built from scratch",
-  "priceWas": "€800 – 1,800 + maintenance",
-  "priceNowLabel": "With us",
-  "priceNow": "€120",
-  "priceNowNote": "a year + VAT",
-  "priceEquiv": "That's €10 a month, everything included.",
-  "features": [
-   "Your address, phone and opening hours, exactly as they are",
-   "Your real Google reviews, nothing invented",
-   "In Catalan, Spanish and English",
-   "Subdomain and hosting included",
-   "Designed for mobile, tablet and desktop"
-  ],
-  "until": "Online until",
-  "days": "{n} days left",
-  "cta": "I'll keep it",
-  "ctaPhone": "Call and claim it",
-  "ctaMail": "Write and claim it",
-  "contact": "Talk to someone on the team",
-  "call": "Call us",
-  "close": "Close",
-  "pill": "What happens to this site?",
-  "foot": "{terms}",
-  "termsLabel": "Terms",
-  "termsHref": "https://websites.datarellie.com/conditions.html",
-  "barLead": "Your website for"
- }
 }
