@@ -1,190 +1,191 @@
 {
-  "locale": "ca",
-  "htmlLang": "ca",
-  "ogLocale": "ca_ES",
-  "pathPrefix": "./",
-  "countryName": "Espanya",
-  "brand": {
-    "sub": "Barberia · Vilanova i la Geltrú"
-  },
-  "meta": {
-    "title": "Esencia Men Studio · Barberia a Vilanova i la Geltrú",
-    "description": "Barberia al Carrer del Col·legi, 35, al centre de Vilanova i la Geltrú. Tall, barba i afaitat clàssic amb hora concertada. Truca o escriu per WhatsApp: 722 38 84 02.",
-    "ogAlt": "Esencia Men Studio, barberia al centre de Vilanova i la Geltrú"
-  },
-  "nav": {
-    "ofici": "L'ofici",
-    "serveis": "Serveis",
-    "opinions": "Opinions",
-    "visita": "Visita'ns",
-    "skip": "Ves al contingut principal",
-    "label": "Navegació principal"
-  },
-  "hero": {
-    "eyebrow": "Carrer del Col·legi, 35 · Centre de Vilanova",
-    "title": "Talls fets a mà, sense presses",
-    "subtitle": "Una barberia de barri amb tres cadires al centre de Vilanova. Escoltem què vols, ho fem bé i t'expliquem com mantenir-ho a casa. Fede, Natan i Sergio hi són cada dia.",
-    "ctaWhatsapp": "Escriu per WhatsApp",
-    "ratingReviews": "opinions a Google",
-    "ratingOnGoogle": "a Google",
-    "factWhereLabel": "On som",
-    "factPhoneLabel": "Telèfon",
-    "factCardLabel": "Pagament",
-    "factCardValue": "Targeta, mòbil o efectiu",
-    "factAccessLabel": "Accés",
-    "factAccessValue": "Entrada accessible amb cadira de rodes",
-    "photoAlt": "Interior de la barberia Esencia Men Studio, a Vilanova i la Geltrú",
-    "photoCredit": "Foto"
-  },
-  "about": {
-    "eyebrow": "L'ofici",
-    "title": "Tres barbers, una manera de treballar",
-    "lead": "Esencia Men Studio és una barberia al Carrer del Col·legi, a dos minuts de la plaça. Treballa amb clients del barri que hi tornen cada tres o quatre setmanes, i amb qui ve de fora perquè li ho han recomanat.",
-    "body1": "El que més es repeteix quan algú parla d'aquesta barberia no és el local ni el preu: és que s'ho prenen el temps que cal. Primer s'escolta com portes el cabell, què t'agrada i quant de temps hi vols dedicar cada matí. Després es talla, amb tisora i màquina, en l'ordre que demana el teu cabell.",
-    "body2": "Tres barbers, cadascun amb el seu estil, i la mateixa exigència: que surtis pel mateix que vas entrar, però amb un tall que t'aguanti bé les properes setmanes. Si alguna cosa no et convenç, es diu i es repassa: és més fàcil arreglar-ho aquí que a casa.",
-    "pullquote": "El que més es repeteix a les opinions: s'ho prenen el temps que cal, i el resultat es nota."
-  },
-  "steps": {
-    "items": {
-      "escoltar": {
-        "title": "Escoltar",
-        "text": "Abans de la primera tallada preguntem com portes el cabell, què t'agrada i quant de temps hi vols dedicar cada matí."
-      },
-      "tallar": {
-        "title": "Tallar",
-        "text": "Tisora, màquina i navalla, en l'ordre que demana el teu cabell. Sense presses i sense acabar amb un tall que no havies demanat."
-      },
-      "acabar": {
-        "title": "Acabar",
-        "text": "Repàs al coll, producte i una explicació clara de com mantenir el tall a casa fins a la propera visita."
-      }
-    }
-  },
-  "features": {
-    "eyebrow": "Serveis",
-    "title": "El que fem a la cadira",
-    "lead": "Tall, barba i afaitat. Ni més ni menys: el que sabem fer bé i el que la gent del barri ve a buscar.",
-    "note": "Els preus es consulten a la barberia o per telèfon. Pagament amb targeta, mòbil o efectiu.",
-    "items": {
-      "tall": {
-        "title": "Tall de cabell",
-        "text": "Tall personalitzat amb tisora i màquina, adaptat a la forma de la cara i al temps que hi vols dedicar cada matí."
-      },
-      "barba": {
-        "title": "Arranjament de barba",
-        "text": "Perfilat, retall i hidratació amb navalla i productes que no irriten la pell."
-      },
-      "afaitat": {
-        "title": "Afaitat clàssic",
-        "text": "Afaitat amb navalla, tovallola calenta i massatge final. El ritual de sempre, fet amb calma."
-      },
-      "nens": {
-        "title": "Talls per als petits",
-        "text": "Primers talls sense presses ni plors. Els nens hi són benvinguts i s'ho passen bé."
-      },
-      "productes": {
-        "title": "Productes de casa",
-        "text": "Les ceres, olis i xampús que fem servir són els mateixos que pots emportar-te a casa."
-      },
-      "reserva": {
-        "title": "Amb hora concertada",
-        "text": "Truca o escriu per WhatsApp i et donem hora. Així no esperes i nosaltres no et fem córrer."
-      }
-    }
-  },
-  "reviews": {
-    "eyebrow": "Opinions",
-    "title": "Cinc estrelles, 147 vegades",
-    "lead": "El que diu la gent que ja s'hi asseu cada mes.",
-    "reviewsWord": "opinions",
-    "onGoogle": "a Google",
-    "readAll": "Llegeix totes les opinions a Google",
-    "starsLabel": "{n}/5",
-    "items": {
-      "lee": {
-        "text": "Bons barbers! Visc a Vilanova després d'anys a Barcelona i aquest lloc està al nivell dels millors de la ciutat, si no per sobre. S'ho prenen el temps que cal i els agrada l'ofici.",
-        "author": "Lee Farrington",
-        "meta": "fa un any",
-        "stars": 5
-      },
-      "alberto": {
-        "text": "Sóc client del Sergio des de fa més de tres anys i no podria estar més content. L'equip és molt amable, professional, i tracta cada client amb una atenció de veritat.",
-        "author": "Alberto S",
-        "meta": "fa un any",
-        "stars": 5
-      },
-      "jordi": {
-        "text": "Hi vaig des del primer dia. El tracte sempre ha estat de deu: bons professionals, atenció al detall i un ambient molt agradable. En Fede, en Natan i en Sergio escolten què vols i cuiden cada detall.",
-        "author": "Jordi Suriol",
-        "meta": "fa 2 mesos",
-        "stars": 5
-      }
-    }
-  },
-  "contact": {
-    "eyebrow": "Visita'ns",
-    "title": "Carrer del Col·legi, 35",
-    "lead": "Som al centre de Vilanova, a peu de la plaça. Truca'ns, escriu-nos o passa a veure'ns.",
-    "addressLabel": "Adreça",
-    "phoneLabel": "Telèfon",
-    "phoneMobileNote": "Mòbil i WhatsApp: et responem el mateix dia.",
-    "phoneNote": "Truca'ns per concertar hora.",
-    "listLabel": "Fitxa de Google",
-    "listValue": "Veure la fitxa i les opinions",
-    "listNote": "Adreça, fotos i ressenyes actualitzades al mapa.",
-    "plusCodeLabel": "Plus code",
-    "whatsappLabel": "Escriure per WhatsApp",
-    "directionsLabel": "Com arribar-hi",
-    "mapNote": "El mapa es carrega quan acceptes les galetes.",
-    "mapLoad": "Carregar el mapa",
-    "mapTitle": "Mapa amb la ubicació d'Esencia Men Studio"
-  },
-  "footer": {
-    "tagline": "Barberia al centre de Vilanova i la Geltrú. Tall, barba i afaitat amb hora concertada.",
-    "navTitle": "Seccions",
-    "contactTitle": "Contacte",
-    "legalTitle": "Informació",
-    "legal": "Aquest lloc no recull dades personals més enllà de les galetes que acceptis.",
-    "rights": "Tots els drets reservats.",
-    "googleListing": "Fitxa a Google"
-  },
-  "cookies": {
-    "policy": "Galetes",
-    "text": "Fem servir galetes per saber quantes persones visiten el lloc i quines pàgines miren. Si acceptes, també carreguem el mapa de Google. Pots dir que no i el lloc funciona igual.",
-    "reject": "Només essencials",
-    "accept": "Acceptar"
-  },
-  "a11y": {
-    "langSwitch": "Idioma",
-    "menuToggle": "Obre el menú"
-  },
-  "offer": {
-    "kicker": "L'hem feta per al teu negoci",
-    "title": "Només has de decidir si la vols.",
-    "lead": "",
-    "priceWasLabel": "Fer-la des de zero",
-    "priceWas": "800 – 1.800 € + manteniment",
-    "priceNowLabel": "Amb nosaltres",
-    "priceNow": "120 €",
-    "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
-    "features": [
-      "Tres idiomes: català, castellà i anglès",
-      "Preparada per a Google i per als assistents d'IA",
-      "Les teves opinions reals de Google, ja incloses",
-      "Feta per al mòbil, la tauleta i l'ordinador"
-    ],
-    "until": "En línia fins al",
-    "days": "Queden {n} dies",
-    "cta": "Me la quedo",
-    "ctaPhone": "Truca i queda-te-la",
-    "ctaMail": "Escriu-nos i queda-te-la",
-    "contact": "Parla amb algú de l'equip",
-    "call": "Truca'ns",
-    "close": "Tanca",
-    "pill": "Què passa amb aquesta web?",
-    "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
-    "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+ "locale": "ca",
+ "htmlLang": "ca",
+ "ogLocale": "ca_ES",
+ "pathPrefix": "./",
+ "countryName": "Espanya",
+ "brand": {
+  "sub": "Barberia · Vilanova i la Geltrú"
+ },
+ "meta": {
+  "title": "Esencia Men Studio · Barberia a Vilanova i la Geltrú",
+  "description": "Barberia al Carrer del Col·legi, 35, al centre de Vilanova i la Geltrú. Tall, barba i afaitat clàssic amb hora concertada. Truca o escriu per WhatsApp: 722 38 84 02.",
+  "ogAlt": "Esencia Men Studio, barberia al centre de Vilanova i la Geltrú"
+ },
+ "nav": {
+  "ofici": "L'ofici",
+  "serveis": "Serveis",
+  "opinions": "Opinions",
+  "visita": "Visita'ns",
+  "skip": "Ves al contingut principal",
+  "label": "Navegació principal"
+ },
+ "hero": {
+  "eyebrow": "Carrer del Col·legi, 35 · Centre de Vilanova",
+  "title": "Talls fets a mà, sense presses",
+  "subtitle": "Una barberia de barri amb tres cadires al centre de Vilanova. Escoltem què vols, ho fem bé i t'expliquem com mantenir-ho a casa. Fede, Natan i Sergio hi són cada dia.",
+  "ctaWhatsapp": "Escriu per WhatsApp",
+  "ratingReviews": "opinions a Google",
+  "ratingOnGoogle": "a Google",
+  "factWhereLabel": "On som",
+  "factPhoneLabel": "Telèfon",
+  "factCardLabel": "Pagament",
+  "factCardValue": "Targeta, mòbil o efectiu",
+  "factAccessLabel": "Accés",
+  "factAccessValue": "Entrada accessible amb cadira de rodes",
+  "photoAlt": "Interior de la barberia Esencia Men Studio, a Vilanova i la Geltrú",
+  "photoCredit": "Foto"
+ },
+ "about": {
+  "eyebrow": "L'ofici",
+  "title": "Tres barbers, una manera de treballar",
+  "lead": "Esencia Men Studio és una barberia al Carrer del Col·legi, a dos minuts de la plaça. Treballa amb clients del barri que hi tornen cada tres o quatre setmanes, i amb qui ve de fora perquè li ho han recomanat.",
+  "body1": "El que més es repeteix quan algú parla d'aquesta barberia no és el local ni el preu: és que s'ho prenen el temps que cal. Primer s'escolta com portes el cabell, què t'agrada i quant de temps hi vols dedicar cada matí. Després es talla, amb tisora i màquina, en l'ordre que demana el teu cabell.",
+  "body2": "Tres barbers, cadascun amb el seu estil, i la mateixa exigència: que surtis pel mateix que vas entrar, però amb un tall que t'aguanti bé les properes setmanes. Si alguna cosa no et convenç, es diu i es repassa: és més fàcil arreglar-ho aquí que a casa.",
+  "pullquote": "El que més es repeteix a les opinions: s'ho prenen el temps que cal, i el resultat es nota."
+ },
+ "steps": {
+  "items": {
+   "escoltar": {
+    "title": "Escoltar",
+    "text": "Abans de la primera tallada preguntem com portes el cabell, què t'agrada i quant de temps hi vols dedicar cada matí."
+   },
+   "tallar": {
+    "title": "Tallar",
+    "text": "Tisora, màquina i navalla, en l'ordre que demana el teu cabell. Sense presses i sense acabar amb un tall que no havies demanat."
+   },
+   "acabar": {
+    "title": "Acabar",
+    "text": "Repàs al coll, producte i una explicació clara de com mantenir el tall a casa fins a la propera visita."
+   }
   }
+ },
+ "features": {
+  "eyebrow": "Serveis",
+  "title": "El que fem a la cadira",
+  "lead": "Tall, barba i afaitat. Ni més ni menys: el que sabem fer bé i el que la gent del barri ve a buscar.",
+  "note": "Els preus es consulten a la barberia o per telèfon. Pagament amb targeta, mòbil o efectiu.",
+  "items": {
+   "tall": {
+    "title": "Tall de cabell",
+    "text": "Tall personalitzat amb tisora i màquina, adaptat a la forma de la cara i al temps que hi vols dedicar cada matí."
+   },
+   "barba": {
+    "title": "Arranjament de barba",
+    "text": "Perfilat, retall i hidratació amb navalla i productes que no irriten la pell."
+   },
+   "afaitat": {
+    "title": "Afaitat clàssic",
+    "text": "Afaitat amb navalla, tovallola calenta i massatge final. El ritual de sempre, fet amb calma."
+   },
+   "nens": {
+    "title": "Talls per als petits",
+    "text": "Primers talls sense presses ni plors. Els nens hi són benvinguts i s'ho passen bé."
+   },
+   "productes": {
+    "title": "Productes de casa",
+    "text": "Les ceres, olis i xampús que fem servir són els mateixos que pots emportar-te a casa."
+   },
+   "reserva": {
+    "title": "Amb hora concertada",
+    "text": "Truca o escriu per WhatsApp i et donem hora. Així no esperes i nosaltres no et fem córrer."
+   }
+  }
+ },
+ "reviews": {
+  "eyebrow": "Opinions",
+  "title": "Cinc estrelles, 147 vegades",
+  "lead": "El que diu la gent que ja s'hi asseu cada mes.",
+  "reviewsWord": "opinions",
+  "onGoogle": "a Google",
+  "readAll": "Llegeix totes les opinions a Google",
+  "starsLabel": "{n}/5",
+  "items": {
+   "lee": {
+    "text": "Bons barbers! Visc a Vilanova després d'anys a Barcelona i aquest lloc està al nivell dels millors de la ciutat, si no per sobre. S'ho prenen el temps que cal i els agrada l'ofici.",
+    "author": "Lee Farrington",
+    "meta": "fa un any",
+    "stars": 5
+   },
+   "alberto": {
+    "text": "Sóc client del Sergio des de fa més de tres anys i no podria estar més content. L'equip és molt amable, professional, i tracta cada client amb una atenció de veritat.",
+    "author": "Alberto S",
+    "meta": "fa un any",
+    "stars": 5
+   },
+   "jordi": {
+    "text": "Hi vaig des del primer dia. El tracte sempre ha estat de deu: bons professionals, atenció al detall i un ambient molt agradable. En Fede, en Natan i en Sergio escolten què vols i cuiden cada detall.",
+    "author": "Jordi Suriol",
+    "meta": "fa 2 mesos",
+    "stars": 5
+   }
+  }
+ },
+ "contact": {
+  "eyebrow": "Visita'ns",
+  "title": "Carrer del Col·legi, 35",
+  "lead": "Som al centre de Vilanova, a peu de la plaça. Truca'ns, escriu-nos o passa a veure'ns.",
+  "addressLabel": "Adreça",
+  "phoneLabel": "Telèfon",
+  "phoneMobileNote": "Mòbil i WhatsApp: et responem el mateix dia.",
+  "phoneNote": "Truca'ns per concertar hora.",
+  "listLabel": "Fitxa de Google",
+  "listValue": "Veure la fitxa i les opinions",
+  "listNote": "Adreça, fotos i ressenyes actualitzades al mapa.",
+  "plusCodeLabel": "Plus code",
+  "whatsappLabel": "Escriure per WhatsApp",
+  "directionsLabel": "Com arribar-hi",
+  "mapNote": "El mapa es carrega quan acceptes les galetes.",
+  "mapLoad": "Carregar el mapa",
+  "mapTitle": "Mapa amb la ubicació d'Esencia Men Studio"
+ },
+ "footer": {
+  "tagline": "Barberia al centre de Vilanova i la Geltrú. Tall, barba i afaitat amb hora concertada.",
+  "navTitle": "Seccions",
+  "contactTitle": "Contacte",
+  "legalTitle": "Informació",
+  "legal": "Aquest lloc no recull dades personals més enllà de les galetes que acceptis.",
+  "rights": "Tots els drets reservats.",
+  "googleListing": "Fitxa a Google"
+ },
+ "cookies": {
+  "policy": "Galetes",
+  "text": "Fem servir galetes per saber quantes persones visiten el lloc i quines pàgines miren. Si acceptes, també carreguem el mapa de Google. Pots dir que no i el lloc funciona igual.",
+  "reject": "Només essencials",
+  "accept": "Acceptar"
+ },
+ "a11y": {
+  "langSwitch": "Idioma",
+  "menuToggle": "Obre el menú"
+ },
+ "offer": {
+  "kicker": "L'hem fet a mida per al teu negoci",
+  "title": "Només has de decidir si la vols.",
+  "lead": "",
+  "priceWasLabel": "Fer-la des de zero",
+  "priceWas": "800 – 1.800 € + manteniment",
+  "priceNowLabel": "Amb nosaltres",
+  "priceNow": "120 €",
+  "priceNowNote": "l'any + IVA",
+  "priceEquiv": "Són 10 € al mes, tot inclòs.",
+  "features": [
+   "La teva adreça, el telèfon i el teu horari, tal com són",
+   "Les teves opinions de Google, sense inventar-ne cap",
+   "En català, castellà i anglès",
+   "Subdomini i hosting inclòs",
+   "Dissenyat per a mòbil, tauleta i ordinador"
+  ],
+  "until": "En línia fins al",
+  "days": "Queden {n} dies",
+  "cta": "Me la quedo",
+  "ctaPhone": "Truca i queda-te-la",
+  "ctaMail": "Escriu-nos i queda-te-la",
+  "contact": "Parla amb algú de l'equip",
+  "call": "Truca'ns",
+  "close": "Tanca",
+  "pill": "Què passa amb aquesta web?",
+  "foot": "{terms}",
+  "termsLabel": "Condicions",
+  "termsHref": "https://websites.datarellie.com/conditions.html"
+ }
 }
