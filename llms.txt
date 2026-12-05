@@ -45,11 +45,11 @@ Tall, barba i afaitat. Ni més ni menys: el que sabem fer bé i el que la gent d
 
 ## Languages
 
-- [Català](https://esenciamenstudio.vilanovailageltru.info/) — default
-- [Español](https://esenciamenstudio.vilanovailageltru.info/es/)
-- [English](https://esenciamenstudio.vilanovailageltru.info/en/)
+- [Català](https://esencia-men-studio.vilanovailageltru.info/) — default
+- [Español](https://esencia-men-studio.vilanovailageltru.info/es/)
+- [English](https://esencia-men-studio.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://esenciamenstudio.vilanovailageltru.info
-- Sitemap: https://esenciamenstudio.vilanovailageltru.info/sitemap.xml
+- Home: https://esencia-men-studio.vilanovailageltru.info
+- Sitemap: https://esencia-men-studio.vilanovailageltru.info/sitemap.xml

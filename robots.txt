@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://esenciamenstudio.vilanovailageltru.info/sitemap.xml
+Sitemap: https://esencia-men-studio.vilanovailageltru.info/sitemap.xml

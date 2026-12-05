@@ -82,14 +82,15 @@
   "redirects": {
     "ca": "/"
   },
-  "manifestTheme": "#14181b",
-  "manifestBackground": "#f8f4ec",
-  "accent": "#14181b",
-  "deep": "#14181b",
-  "gold": "#c9a061",
-  "light": "#e8dfcd",
-  "paper": "#f8f4ec",
+  "manifestTheme": "#221a22",
+  "manifestBackground": "#fbf8f7",
+  "accent": "#2b2430",
+  "deep": "#221a22",
+  "gold": "#c8886e",
+  "light": "#d3bcbe",
+  "paper": "#fbf8f7",
   "offerEnds": "2026-12-19",
   "buyUrl": "",
-  "offerEmail": ""
+  "offerEmail": "",
+  "codeNameReadable": "esencia-men-studio"
 }

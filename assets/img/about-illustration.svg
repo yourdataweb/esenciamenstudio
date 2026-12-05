@@ -3,20 +3,20 @@
 
   <defs>
     <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#faf8f3"/>
-      <stop offset="1" stop-color="#f8f4ec"/>
+      <stop offset="0" stop-color="#fcfafa"/>
+      <stop offset="1" stop-color="#fbf8f7"/>
     </linearGradient>
     <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#dad2c1"/>
-      <stop offset="1" stop-color="#aca598"/>
+      <stop offset="0" stop-color="#c6b1b3"/>
+      <stop offset="1" stop-color="#9c8b8d"/>
     </linearGradient>
     <linearGradient id="win" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#f6f3ec"/>
-      <stop offset="1" stop-color="#eee7da"/>
+      <stop offset="0" stop-color="#eee6e6"/>
+      <stop offset="1" stop-color="#decdcf"/>
     </linearGradient>
     <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#a58350"/>
-      <stop offset="1" stop-color="#715a36"/>
+      <stop offset="0" stop-color="#a4705a"/>
+      <stop offset="1" stop-color="#704c3e"/>
     </linearGradient>
     <linearGradient id="beam" x1="0.5" y1="0" x2="0.72" y2="1">
       <stop offset="0" stop-color="#fffdf6" stop-opacity="0.55"/>
@@ -28,55 +28,55 @@
 
   <!-- floor -->
   <rect y="452" width="800" height="148" fill="url(#floor)"/>
-  <path d="M0 452h800" stroke="#303436" stroke-width="2"/>
+  <path d="M0 452h800" stroke="#3d353d" stroke-width="2"/>
 
   <!-- window with daylight -->
-  <rect x="66" y="86" width="272" height="238" rx="10" fill="url(#win)" stroke="#b5aea0" stroke-width="9"/>
-  <path d="M202 86v238M66 205h272" stroke="#b5aea0" stroke-width="7"/>
+  <rect x="66" y="86" width="272" height="238" rx="10" fill="url(#win)" stroke="#a59394" stroke-width="9"/>
+  <path d="M202 86v238M66 205h272" stroke="#a59394" stroke-width="7"/>
   <path d="M66 324 338 86v238Z" fill="url(#beam)"/>
 
   <!-- picture on the wall -->
-  <rect x="566" y="104" width="150" height="106" rx="6" fill="#e9e5de" stroke="#b5aea0" stroke-width="6"/>
-  <path d="M590 190l34-44 26 32 20-24 26 36Z" fill="#e5d1b3"/>
-  <circle cx="676" cy="132" r="10" fill="#c9a061"/>
+  <rect x="566" y="104" width="150" height="106" rx="6" fill="#ece9e8" stroke="#a59394" stroke-width="6"/>
+  <path d="M590 190l34-44 26 32 20-24 26 36Z" fill="#e5c6b9"/>
+  <circle cx="676" cy="132" r="10" fill="#c8886e"/>
 
   <!-- oval mirror with a lit bulb strip, the one thing that says "salon" -->
-  <ellipse cx="452" cy="230" rx="86" ry="104" fill="#f8f4ec" stroke="#c9a061" stroke-width="9"/>
-  <ellipse cx="452" cy="230" rx="72" ry="90" fill="#f6f3ec" opacity=".8"/>
-  <g stroke="#c9a061" stroke-width="3" stroke-linecap="round">
+  <ellipse cx="452" cy="230" rx="86" ry="104" fill="#fbf8f7" stroke="#c8886e" stroke-width="9"/>
+  <ellipse cx="452" cy="230" rx="72" ry="90" fill="#eee6e6" opacity=".8"/>
+  <g stroke="#c8886e" stroke-width="3" stroke-linecap="round">
     <path d="M378 152l-14-14M452 126v-20M526 152l14-14"/>
   </g>
-  <g fill="#f8f4ec" stroke="#c9a061" stroke-width="2.5">
+  <g fill="#fbf8f7" stroke="#c8886e" stroke-width="2.5">
     <circle cx="364" cy="138" r="6"/><circle cx="452" cy="106" r="6"/><circle cx="540" cy="138" r="6"/>
   </g>
   <!-- styling chair: back, seat, headrest, column and a star base -->
   <g>
-    <rect x="596" y="196" width="96" height="128" rx="18" fill="#e5d1b3" stroke="#303436" stroke-width="3"/>
-    <rect x="612" y="214" width="64" height="52" rx="10" fill="#f8f4ec" opacity=".55"/>
-    <rect x="586" y="318" width="118" height="34" rx="14" fill="#14181b"/>
-    <rect x="632" y="352" width="24" height="54" fill="#303436"/>
-    <path d="M588 406h112" stroke="#303436" stroke-width="9" stroke-linecap="round"/>
-    <path d="M600 406l-14 34M688 406l14 34" stroke="#303436" stroke-width="7" stroke-linecap="round"/>
+    <rect x="596" y="196" width="96" height="128" rx="18" fill="#e5c6b9" stroke="#3d353d" stroke-width="3"/>
+    <rect x="612" y="214" width="64" height="52" rx="10" fill="#fbf8f7" opacity=".55"/>
+    <rect x="586" y="318" width="118" height="34" rx="14" fill="#221a22"/>
+    <rect x="632" y="352" width="24" height="54" fill="#3d353d"/>
+    <path d="M588 406h112" stroke="#3d353d" stroke-width="9" stroke-linecap="round"/>
+    <path d="M600 406l-14 34M688 406l14 34" stroke="#3d353d" stroke-width="7" stroke-linecap="round"/>
   </g>
   <!-- trolley with bottles -->
-  <rect x="386" y="368" width="150" height="9" rx="4" fill="#a58350"/>
-  <g fill="#f8f4ec" stroke="#303436" stroke-width="2.5">
+  <rect x="386" y="368" width="150" height="9" rx="4" fill="#a4705a"/>
+  <g fill="#fbf8f7" stroke="#3d353d" stroke-width="2.5">
     <rect x="398" y="328" width="18" height="40" rx="4"/>
     <rect x="424" y="318" width="18" height="50" rx="4"/>
     <rect x="450" y="334" width="18" height="34" rx="4"/>
     <rect x="476" y="322" width="18" height="46" rx="4"/>
   </g>
-  <g fill="#c9a061">
+  <g fill="#c8886e">
     <rect x="398" y="328" width="18" height="9" rx="3"/>
     <rect x="424" y="318" width="18" height="9" rx="3"/>
     <rect x="476" y="322" width="18" height="9" rx="3"/>
   </g>
-  <path d="M386 400h150v8H386Z" fill="#715a36"/>
+  <path d="M386 400h150v8H386Z" fill="#704c3e"/>
   <!-- plant -->
   <g>
-    <path d="M726 452v-38" stroke="#755d38" stroke-width="4"/>
-    <path d="M726 424c-20-8-28-24-26-38 16 2 26 14 26 28Z" fill="#b18d55"/>
-    <path d="M726 412c18-10 26-26 24-38-14 2-24 14-24 28Z" fill="#d5b584"/>
-    <path d="M708 452h36l-6 28h-24Z" fill="#715a36"/>
+    <path d="M726 452v-38" stroke="#744f40" stroke-width="4"/>
+    <path d="M726 424c-20-8-28-24-26-38 16 2 26 14 26 28Z" fill="#b07861"/>
+    <path d="M726 412c18-10 26-26 24-38-14 2-24 14-24 28Z" fill="#d4a28e"/>
+    <path d="M708 452h36l-6 28h-24Z" fill="#704c3e"/>
   </g>
 </svg>

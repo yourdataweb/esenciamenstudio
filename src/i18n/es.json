@@ -57,7 +57,7 @@
         "text": "Tijera, máquina y navaja, en el orden que pide tu pelo. Sin prisa y sin acabar con un corte que no habías pedido."
       },
       "acabar": {
-        "title": "Acabar",
+        "title": "Terminar",
         "text": "Repaso del cuello, producto y una explicación clara de cómo mantener el corte en casa hasta la próxima visita."
       }
     }
@@ -171,7 +171,7 @@
     "priceNowLabel": "Con nosotros",
     "priceNow": "120 €",
     "priceNowNote": "al año + IVA",
-    "priceEquiv": "Son 10 € al mes, todo incluido.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomas: catalán, castellano e inglés",
       "Preparada para Google y para los asistentes de IA",
@@ -189,7 +189,7 @@
     "pill": "¿Qué pasa con esta web?",
     "foot": "Pago seguro. {terms}. Si no la quieres, la retiramos al acabar el periodo sin coste.",
     "termsLabel": "Condiciones",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   },
   "brand": {
     "sub": "Barbería · Vilanova i la Geltrú"
