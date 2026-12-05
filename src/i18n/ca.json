@@ -1,22 +1,16 @@
 {
-  "locale": "ca",
-  "htmlLang": "ca",
+  "lang": "ca",
+  "locale": "ca_ES",
   "ogLocale": "ca_ES",
   "pathPrefix": "./",
   "countryName": "Espanya",
-  "brand": {
-    "sub": "Barberia · Vilanova i la Geltrú"
-  },
-  "meta": {
-    "title": "Esencia Men Studio · Barberia a Vilanova i la Geltrú",
-    "description": "Barberia al Carrer del Col·legi, 35, al centre de Vilanova i la Geltrú. Tall, barba i afaitat clàssic amb hora concertada. Truca o escriu per WhatsApp: 722 38 84 02.",
-    "ogAlt": "Esencia Men Studio, barberia al centre de Vilanova i la Geltrú"
-  },
   "nav": {
-    "ofici": "L'ofici",
-    "serveis": "Serveis",
-    "opinions": "Opinions",
-    "visita": "Visita'ns",
+    "s1": "L'ofici",
+    "s2": "Serveis",
+    "s3": "Opinions",
+    "s4": "Visita'ns",
+    "s5": "Opinions",
+    "contact": "Contacte",
     "skip": "Ves al contingut principal",
     "label": "Navegació principal"
   },
@@ -24,15 +18,12 @@
     "eyebrow": "Carrer del Col·legi, 35 · Centre de Vilanova",
     "title": "Talls fets a mà, sense presses",
     "subtitle": "Una barberia de barri amb tres cadires al centre de Vilanova. Escoltem què vols, ho fem bé i t'expliquem com mantenir-ho a casa. Fede, Natan i Sergio hi són cada dia.",
-    "ctaWhatsapp": "Escriu per WhatsApp",
-    "ratingReviews": "opinions a Google",
-    "ratingOnGoogle": "a Google",
-    "factWhereLabel": "On som",
-    "factPhoneLabel": "Telèfon",
-    "factCardLabel": "Pagament",
-    "factCardValue": "Targeta, mòbil o efectiu",
-    "factAccessLabel": "Accés",
-    "factAccessValue": "Entrada accessible amb cadira de rodes",
+    "ctaPrimary": "Escriu per WhatsApp",
+    "ctaSecondary": "",
+    "fact1": "",
+    "fact2": "",
+    "fact3": "",
+    "viewOnGoogle": "",
     "photoAlt": "Interior de la barberia Esencia Men Studio, a Vilanova i la Geltrú",
     "photoCredit": "Foto"
   },
@@ -42,9 +33,20 @@
     "lead": "Esencia Men Studio és una barberia al Carrer del Col·legi, a dos minuts de la plaça. Treballa amb clients del barri que hi tornen cada tres o quatre setmanes, i amb qui ve de fora perquè li ho han recomanat.",
     "body1": "El que més es repeteix quan algú parla d'aquesta barberia no és el local ni el preu: és que s'ho prenen el temps que cal. Primer s'escolta com portes el cabell, què t'agrada i quant de temps hi vols dedicar cada matí. Després es talla, amb tisora i màquina, en l'ordre que demana el teu cabell.",
     "body2": "Tres barbers, cadascun amb el seu estil, i la mateixa exigència: que surtis pel mateix que vas entrar, però amb un tall que t'aguanti bé les properes setmanes. Si alguna cosa no et convenç, es diu i es repassa: és més fàcil arreglar-ho aquí que a casa.",
-    "pullquote": "El que més es repeteix a les opinions: s'ho prenen el temps que cal, i el resultat es nota."
+    "fact1Label": "",
+    "fact1Value": "",
+    "fact2Label": "",
+    "fact2Value": "",
+    "fact3Label": "",
+    "fact3Value": "",
+    "fact4Label": "",
+    "fact4Value": "",
+    "illustrationAlt": "Il·lustració d'un racó de perruqueria amb mirall, cadira i prestatges"
   },
-  "steps": {
+  "features": {
+    "eyebrow": "",
+    "title": "Què hi trobaràs",
+    "lead": "",
     "items": {
       "escoltar": {
         "title": "Escoltar",
@@ -60,7 +62,7 @@
       }
     }
   },
-  "features": {
+  "menu": {
     "eyebrow": "Serveis",
     "title": "El que fem a la cadira",
     "lead": "Tall, barba i afaitat. Ni més ni menys: el que sabem fer bé i el que la gent del barri ve a buscar.",
@@ -96,10 +98,10 @@
     "eyebrow": "Opinions",
     "title": "Cinc estrelles, 147 vegades",
     "lead": "El que diu la gent que ja s'hi asseu cada mes.",
+    "starsLabel": "{n}/5",
     "reviewsWord": "opinions",
     "onGoogle": "a Google",
     "readAll": "Llegeix totes les opinions a Google",
-    "starsLabel": "{n}/5",
     "items": {
       "lee": {
         "text": "Bons barbers! Visc a Vilanova després d'anys a Barcelona i aquest lloc està al nivell dels millors de la ciutat, si no per sobre. S'ho prenen el temps que cal i els agrada l'ofici.",
@@ -122,44 +124,46 @@
     }
   },
   "contact": {
-    "eyebrow": "Visita'ns",
-    "title": "Carrer del Col·legi, 35",
-    "lead": "Som al centre de Vilanova, a peu de la plaça. Truca'ns, escriu-nos o passa a veure'ns.",
     "addressLabel": "Adreça",
-    "phoneLabel": "Telèfon",
-    "phoneMobileNote": "Mòbil i WhatsApp: et responem el mateix dia.",
     "phoneNote": "Truca'ns per concertar hora.",
-    "listLabel": "Fitxa de Google",
-    "listValue": "Veure la fitxa i les opinions",
-    "listNote": "Adreça, fotos i ressenyes actualitzades al mapa.",
     "plusCodeLabel": "Plus code",
-    "whatsappLabel": "Escriure per WhatsApp",
-    "directionsLabel": "Com arribar-hi",
+    "listingLabel": "Fitxa de Google",
     "mapNote": "El mapa es carrega quan acceptes les galetes.",
     "mapLoad": "Carregar el mapa",
-    "mapTitle": "Mapa amb la ubicació d'Esencia Men Studio"
+    "mapTitle": "Mapa amb la ubicació d'Esencia Men Studio",
+    "ctaCall": "Trucar",
+    "ctaDirections": "Com arribar-hi",
+    "whatsappCta": "Escriure per WhatsApp",
+    "eyebrow": "Contacte",
+    "title": "Carrer del Col·legi, 35",
+    "lead": "Som al centre de Vilanova, a peu de la plaça. Truca'ns, escriu-nos o passa a veure'ns."
   },
   "footer": {
-    "tagline": "Barberia al centre de Vilanova i la Geltrú. Tall, barba i afaitat amb hora concertada.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
-    "legal": "Aquest lloc no recull dades personals més enllà de les galetes que acceptis.",
-    "rights": "Tots els drets reservats.",
-    "googleListing": "Fitxa a Google"
+    "siteLink": "Fitxa a Google",
+    "tagline": "Barberia al centre de Vilanova i la Geltrú. Tall, barba i afaitat amb hora concertada.",
+    "legal": "Aquest lloc només fa servir galetes analítiques, i només si les accepta. No hi ha publicitat ni perfils de visitants."
   },
+  "meta": {
+    "title": "Esencia Men Studio · Barberia a Vilanova i la Geltrú",
+    "description": "Barberia al Carrer del Col·legi, 35, al centre de Vilanova i la Geltrú. Tall, barba i afaitat clàssic amb hora concertada. Truca o escriu per WhatsApp: 722 38 84 02.",
+    "ogAlt": "Esencia Men Studio, barberia al centre de Vilanova i la Geltrú"
+  },
+  "brand_sub": "Barberia · Vilanova i la Geltrú",
   "cookies": {
     "policy": "Galetes",
-    "text": "Fem servir galetes per saber quantes persones visiten el lloc i quines pàgines miren. Si acceptes, també carreguem el mapa de Google. Pots dir que no i el lloc funciona igual.",
+    "accept": "Acceptar",
     "reject": "Només essencials",
-    "accept": "Acceptar"
+    "text": "Fem servir galetes analítiques per saber com es consulta el lloc. Pot acceptar-les o quedar-se només amb les essencials."
   },
   "a11y": {
-    "langSwitch": "Idioma",
+    "langSwitch": "Canvi d'idioma",
     "menuToggle": "Obre el menú"
   },
   "offer": {
-    "kicker": "L'hem fet a mida per al teu negoci",
+    "kicker": "L'hem feta per al teu negoci",
     "title": "Només has de decidir si la vols.",
     "lead": "",
     "priceWasLabel": "Fer-la des de zero",
@@ -167,12 +171,12 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "",
+    "priceEquiv": "Són 10 € al mes, tot inclòs.",
     "features": [
-      "Subdomini i hosting inclòs",
-      "En català, castellà i anglès",
-      "Dissenyat per a mòbil, tauleta i ordinador",
-      "Amb una selecció de les millors resenyes dels teus clients a Google"
+      "Tres idiomes: català, castellà i anglès",
+      "Preparada per a Google i per als assistents d'IA",
+      "Les teves opinions reals de Google, ja incloses",
+      "Feta per al mòbil, la tauleta i l'ordinador"
     ],
     "until": "En línia fins al",
     "days": "Queden {n} dies",
@@ -183,9 +187,11 @@
     "call": "Truca'ns",
     "close": "Tanca",
     "pill": "Què passa amb aquesta web?",
-    "foot": "{terms}",
+    "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://websites.datarellie.com/conditions.html",
-    "barLead": "La teva web per"
+    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+  },
+  "brand": {
+    "sub": "Barberia · Vilanova i la Geltrú"
   }
 }

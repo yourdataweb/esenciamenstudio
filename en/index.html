@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Esencia Men Studio · Barbershop in Vilanova i la Geltrú</title>
 <meta name="description" content="Barbershop on Carrer del Col·legi, 35, in central Vilanova i la Geltrú. Cuts, beards and classic shaves by appointment. Call or message on WhatsApp: 722 38 84 02.">
-<meta name="author" content="Esencia Men Studio">
-<meta name="theme-color" content="#16191c">
+<meta name="theme-color" content="#221a22">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://esenciamenstudio.vilanovailageltru.info/en/">
 
@@ -46,7 +45,6 @@
 <link rel="stylesheet" href="../assets/css/styles.css">
 <link rel="stylesheet" href="../assets/css/offer-panel.css">
 
-
 <script>
   /* Google Analytics 4 with consent mode. Goes in <head> of every generated page,
      before any other script. Nothing is fetched from Google until the visitor
@@ -75,6 +73,7 @@
       s.async = true;
       s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
       document.head.appendChild(s);
+      gtag('config', ID, { cookie_domain: 'none' });
     }
 
     function grant() {
@@ -226,256 +225,247 @@
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
 
-<div class="band">
-  <div class="wrap band__inner">
-    <p class="band__note">
-      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-      Carrer del Col·legi, 35, Loc 20 · Vilanova i la Geltrú
-    </p>
-    <!-- Language switch: closed it shows the current language's flag;
-         opening it lists the others. Markup owned by the shared
-         component (site-components/components.css). -->
-    <details class="langs" data-langs>
-      <summary class="langs__toggle">
-        <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#00247d"/><path d="M0 0 24 16M24 0 0 16" stroke="#fff" stroke-width="3.2"/><path d="M0 0 24 16M24 0 0 16" stroke="#cf142b" stroke-width="1.6"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="5.2"/><path d="M12 0v16M0 8h24" stroke="#cf142b" stroke-width="3"/></svg></span>
-        <span class="langs__code">en</span>
-        <svg class="langs__chevron" viewBox="0 0 8 5" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false"><path d="M.8.9 4 4.1 7.2.9"/></svg>
-        <span class="sr-only">Language</span>
-      </summary>
-      <nav class="langs__menu" aria-label="Language">
-        
-        <a class="langs__link" href="../" hreflang="ca" lang="ca">
-          <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#fcdd09"/><g fill="#da121a"><rect y="1.7778" width="24" height="1.7778"/><rect y="5.3334" width="24" height="1.7778"/><rect y="8.889" width="24" height="1.7778"/><rect y="12.4446" width="24" height="1.7778"/></g></svg></span>
-          <span class="langs__code">ca</span>
-          <span class="langs__name">Català</span>
-        </a>
-        
-        <a class="langs__link" href="../es/" hreflang="es" lang="es">
-          <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#c60b1e"/><rect y="4" width="24" height="8" fill="#ffc400"/></svg></span>
-          <span class="langs__code">es</span>
-          <span class="langs__name">Español</span>
-        </a>
-        
-        <a class="langs__link" href="../en/" hreflang="en" lang="en" aria-current="true">
-          <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#00247d"/><path d="M0 0 24 16M24 0 0 16" stroke="#fff" stroke-width="3.2"/><path d="M0 0 24 16M24 0 0 16" stroke="#cf142b" stroke-width="1.6"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="5.2"/><path d="M12 0v16M0 8h24" stroke="#cf142b" stroke-width="3"/></svg></span>
-          <span class="langs__code">en</span>
-          <span class="langs__name">English</span>
-        </a>
-        
-      </nav>
-    </details>
-  </div>
-</div>
-
-<header class="bar">
-  <div class="wrap bar__inner">
-    <a class="sign" href="../">
-      <span class="sign__mark" aria-hidden="true">
-        <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="brand" href="../" aria-label="Esencia Men Studio — Vilanova i la Geltrú">
+      <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="11" cy="30" r="4.2"/>
           <circle cx="11" cy="10" r="4.2"/>
           <path d="M14.2 27.3 33 8.5M14.2 12.7 33 31.5"/>
           <path d="M22.4 20.4 27 25"/>
         </svg>
-      </span>
-      <span class="sign__text">
-        <span class="sign__name">Esencia Men</span>
-        <span class="sign__sub">Barbershop · Vilanova i la Geltrú</span>
+      <span class="brand__text">
+        <span class="brand__name">Esencia Men Studio</span>
+        <span class="brand__sub">Barbershop · Vilanova i la Geltrú</span>
       </span>
     </a>
-    <nav class="primary-nav" id="site-nav" data-open="false" aria-label="Primary navigation">
-      <ul class="primary-nav__list">
-        <li><a class="primary-nav__link" href="#ofici">The craft</a></li>
-        <li><a class="primary-nav__link" href="#serveis">Services</a></li>
-        <li><a class="primary-nav__link" href="#opinions">Reviews</a></li>
-        <li><a class="primary-nav__link" href="#visita">Find us</a></li>
+    <nav class="nav" id="site-nav" data-open="false" aria-label="Primary navigation">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#ofici">The craft</a></li>
+        <li><a class="nav__link" href="#serveis">Services</a></li>
+        <li><a class="nav__link" href="#com">Reviews</a></li>
+        
+        <li><a class="nav__link" href="#opinions">Reviews</a></li>
       </ul>
     </nav>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open the menu">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+    <div class="header__tools">
+      <details class="langs" data-langs>
+        <summary class="langs__toggle">
+          <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#00247d"/><path d="M0 0 24 16M24 0 0 16" stroke="#fff" stroke-width="3.2"/><path d="M0 0 24 16M24 0 0 16" stroke="#cf142b" stroke-width="1.6"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="5.2"/><path d="M12 0v16M0 8h24" stroke="#cf142b" stroke-width="3"/></svg></span>
+          <span class="langs__code">en</span>
+          <svg class="langs__chevron" viewBox="0 0 8 5" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true" focusable="false"><path d="M.8.9 4 4.1 7.2.9"/></svg>
+          <span class="sr-only">Language switch</span>
+        </summary>
+        <nav class="langs__menu" aria-label="Language switch">
+          
+          <a class="langs__link" href="../" hreflang="ca" lang="ca">
+            <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#fcdd09"/><g fill="#da121a"><rect y="1.7778" width="24" height="1.7778"/><rect y="5.3334" width="24" height="1.7778"/><rect y="8.889" width="24" height="1.7778"/><rect y="12.4446" width="24" height="1.7778"/></g></svg></span>
+            <span class="langs__code">ca</span>
+            <span class="langs__name">Català</span>
+          </a>
+          
+          <a class="langs__link" href="../es/" hreflang="es" lang="es">
+            <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#c60b1e"/><rect y="4" width="24" height="8" fill="#ffc400"/></svg></span>
+            <span class="langs__code">es</span>
+            <span class="langs__name">Español</span>
+          </a>
+          
+          <a class="langs__link" href="../en/" hreflang="en" lang="en" aria-current="true">
+            <span class="langs__flag" aria-hidden="true"><svg viewBox="0 0 24 16"><rect width="24" height="16" fill="#00247d"/><path d="M0 0 24 16M24 0 0 16" stroke="#fff" stroke-width="3.2"/><path d="M0 0 24 16M24 0 0 16" stroke="#cf142b" stroke-width="1.6"/><path d="M12 0v16M0 8h24" stroke="#fff" stroke-width="5.2"/><path d="M12 0v16M0 8h24" stroke="#cf142b" stroke-width="3"/></svg></span>
+            <span class="langs__code">en</span>
+            <span class="langs__name">English</span>
+          </a>
+          
+        </nav>
+      </details>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open the menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
 <main id="main">
 
-  <section class="entry" aria-labelledby="entry-title">
-    <div class="wrap entry__grid">
-      <div class="entry__copy">
-        <p class="kicker">Carrer del Col·legi, 35 · Central Vilanova</p>
-        <h1 class="entry__title" id="entry-title">Cuts by hand, without the rush</h1>
-        <p class="entry__lead">A neighbourhood barbershop with three chairs in central Vilanova. We listen to what you want, do it properly, and tell you how to keep it at home. Fede, Natan and Sergio are there every day.</p>
-
-        <div class="entry__actions">
-          
-          <a class="button button--solid" href="https://wa.me/34722388402" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm4.52 12.09c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+  <section class="hero " aria-labelledby="hero-title">
+    
+    <figure class="hero__photo">
+      <img src="../assets/img/hero-photo.jpg" alt="Inside Esencia Men Studio barbershop in Vilanova i la Geltrú" width="1600" height="1000" fetchpriority="high" decoding="async">
+      
+      <figcaption class="hero__credit" data-photo-credit>
+        Photo:
+        <a href="https://maps.google.com/maps/contrib/101771824316828077491" target="_blank" rel="noopener nofollow">Esencia Men Studio - Barbería</a>
+      </figcaption>
+      
+    </figure>
+    
+    <div class="wrap hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow hero__eyebrow">Carrer del Col·legi, 35 · Central Vilanova</p>
+        <h1 class="hero__title" id="hero-title">Cuts by hand, without the rush</h1>
+        <p class="hero__subtitle">A neighbourhood barbershop with three chairs in central Vilanova. We listen to what you want, do it properly, and tell you how to keep it at home. Fede, Natan and Sergio are there every day.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="tel:+34722388402">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.6a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.6 2.6.7a2 2 0 0 1 1.7 2.1Z"/></svg>
             Message on WhatsApp
           </a>
-          
-          <a class="button button--line" href="tel:+34722388402">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.6a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.6 2.6.7a2 2 0 0 1 1.7 2.1Z"/></svg>
-            722 38 84 02
+          <a class="btn btn--light" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.2235678,1.7255220999999998" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 20 3 17V4l6 3 6-3 6 3v13l-6-3-6 3Z"/><path d="M9 7v13M15 4v13"/></svg>
+            
           </a>
         </div>
-
-        
-        <p class="entry__score">
-          <span class="entry__stars" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.4l-5.8 3.1 1.1-6.45-4.7-4.6 6.5-.95L12 2.6Z"/></svg>
-          </span>
-          <strong>5.0</strong>
-          <span>147 Google reviews</span>
-        </p>
-        
-      </div>
-
-      
-      <figure class="retrat">
-        <img src="../assets/img/hero-photo.jpg" alt="Inside Esencia Men Studio barbershop in Vilanova i la Geltrú" width="1067" height="1600" fetchpriority="high" decoding="async">
-        
-        <figcaption class="retrat__credit" data-photo-credit>
-          <span>Photo:</span>
-          <a href="https://maps.google.com/maps/contrib/101771824316828077491" target="_blank" rel="noopener nofollow">Esencia Men Studio - Barbería</a>
-        </figcaption>
-        
-      </figure>
-      
-    </div>
-
-    <div class="wrap">
-      <dl class="placa">
-        <div class="placa__cell">
-          <dt>Where we are</dt>
-          <dd><a href="https://www.google.com/maps/dir/?api=1&amp;destination=41.2235678,1.7255220999999998" target="_blank" rel="noopener">Carrer del Col·legi, 35, Loc 20</a></dd>
-        </div>
-        <div class="placa__cell">
-          <dt>Phone</dt>
-          <dd><a href="tel:+34722388402">722 38 84 02</a></dd>
-        </div>
-        <div class="placa__cell">
-          <dt>Payment</dt>
-          <dd>Card, phone or cash</dd>
-        </div>
-        <div class="placa__cell">
-          <dt>Access</dt>
-          <dd>Step-free entrance, wheelchair accessible</dd>
-        </div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="ofici" id="ofici" aria-labelledby="ofici-title">
-    <div class="wrap ofici__grid">
-      <div class="ofici__copy reveal">
-        <p class="kicker">The craft</p>
-        <h2 class="heading" id="ofici-title">Three barbers, one way of working</h2>
-        <p class="ofici__lead">Esencia Men Studio is a barbershop on Carrer del Col·legi, two minutes from the square. It serves neighbours who come back every three or four weeks, and people from further out who were sent by a friend.</p>
-        <p>What comes up most when people talk about this shop is not the room or the price: it is that they take the time it needs. First they ask how you wear your hair, what you like, and how long you want to spend on it each morning. Then they cut, with scissors and clippers, in the order your hair asks for.</p>
-        <p>Three barbers, each with their own style, and the same standard: you should walk out the same door you came in by, with a cut that still holds up weeks later. If something is not right, say so and it gets fixed — easier here than at home.</p>
-      </div>
-      <div class="ofici__aside reveal">
-        <blockquote class="ofici__quote">
-          <p>What comes up again and again in the reviews: they take the time it needs, and you can see it in the result.</p>
-        </blockquote>
-        <ul class="craft">
-          
-          <li class="craft__item">
-            <span class="craft__num" aria-hidden="true">1</span>
-            <div>
-              <h3>Listen</h3>
-              <p>Before the first cut we ask how you wear your hair, what you like, and how long you want to spend on it each morning.</p>
-            </div>
+        <ul class="hero__facts">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v8a3 3 0 0 0 6 0V3"/><path d="M7 11v10"/><path d="M17 3c-1.4 1.6-2 3.4-2 5.5S16 12 17 13v8"/></svg>
+            <span></span>
           </li>
-          
-          <li class="craft__item">
-            <span class="craft__num" aria-hidden="true">2</span>
-            <div>
-              <h3>Cut</h3>
-              <p>Scissors, clippers and razor, in the order your hair asks for. No rush, and no cut you did not ask for.</p>
-            </div>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/><path d="m9.5 16 1.8 1.8 3.4-3.6"/></svg>
+            <span></span>
           </li>
-          
-          <li class="craft__item">
-            <span class="craft__num" aria-hidden="true">3</span>
-            <div>
-              <h3>Finish</h3>
-              <p>Neckline tidied, product applied, and a clear explanation of how to keep the cut at home until the next visit.</p>
-            </div>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3"/><path d="M4 21h16"/><path d="M12 21V9"/><path d="M12 9 6 15h12L12 9Z"/></svg>
+            <span></span>
           </li>
-          
         </ul>
       </div>
     </div>
   </section>
 
-  <section class="serveis" id="serveis" aria-labelledby="serveis-title">
+  <section class="section esencia__about" id="ofici" aria-labelledby="ofici-title">
     <div class="wrap">
-      <div class="serveis__head reveal">
-        <p class="kicker">Services</p>
-        <h2 class="heading" id="serveis-title">What happens in the chair</h2>
-        <p class="serveis__lead">Cuts, beards and shaves. Nothing more: what we do well, and what people round here come in for.</p>
+      <div class="esencia__aboutGrid">
+        <div class="esencia__aboutCopy reveal">
+          <p class="eyebrow">The craft</p>
+          <h2 class="h2" id="ofici-title">Three barbers, one way of working</h2>
+          <p class="lead">Esencia Men Studio is a barbershop on Carrer del Col·legi, two minutes from the square. It serves neighbours who come back every three or four weeks, and people from further out who were sent by a friend.</p>
+          <p>What comes up most when people talk about this shop is not the room or the price: it is that they take the time it needs. First they ask how you wear your hair, what you like, and how long you want to spend on it each morning. Then they cut, with scissors and clippers, in the order your hair asks for.</p>
+          <p>Three barbers, each with their own style, and the same standard: you should walk out the same door you came in by, with a cut that still holds up weeks later. If something is not right, say so and it gets fixed — easier here than at home.</p>
+        </div>
+        <div class="esencia__aboutCard reveal">
+          <figure class="esencia__aboutMedia">
+            <img src="../assets/img/about-illustration.svg" alt="Illustration of a salon corner with mirror, chair and shelves" width="800" height="600" loading="lazy" decoding="async">
+          </figure>
+          <dl class="esencia__aboutFacts">
+            <div class="esencia-fact">
+              <dt class="esencia-fact__label"></dt>
+              <dd class="esencia-fact__value"></dd>
+            </div>
+            <div class="esencia-fact">
+              <dt class="esencia-fact__label"></dt>
+              <dd class="esencia-fact__value"></dd>
+            </div>
+            <div class="esencia-fact">
+              <dt class="esencia-fact__label"></dt>
+              <dd class="esencia-fact__value"></dd>
+            </div>
+            <div class="esencia-fact">
+              <dt class="esencia-fact__label"></dt>
+              <dd class="esencia-fact__value"></dd>
+            </div>
+          </dl>
+        </div>
       </div>
-      <ul class="cards">
-        
-        <li class="card reveal">
-          <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="19" r="2.6"/><circle cx="7" cy="5" r="2.6"/><path d="M9.2 17.3 19 6.4M9.2 6.7 19 17.6"/><path d="M14.6 12 17 14.6"/></svg></span>
-          <h3>Haircut</h3>
-          <p>A cut shaped with scissors and clippers to suit your face and the time you want to spend on it each morning.</p>
-        </li>
-        
-        <li class="card reveal">
-          <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7c0 6 3 10 7 10s7-4 7-10"/><path d="M5 7c1.4 2.4 3.4 3.6 7 3.6s5.6-1.2 7-3.6"/><path d="M9.5 12.5v1.6M14.5 12.5v1.6"/></svg></span>
-          <h3>Beard trim</h3>
-          <p>Shaped, trimmed and conditioned with a razor and products that do not irritate the skin.</p>
-        </li>
-        
-        <li class="card reveal">
-          <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15.5 15.5 4"/><path d="M4 15.5 8.5 20 20 8.5 15.5 4"/><path d="M6.8 12.7 11.3 17.2"/></svg></span>
-          <h3>Classic shave</h3>
-          <p>Razor shave with a hot towel and a finishing massage. The old ritual, done unhurried.</p>
-        </li>
-        
-        <li class="card reveal">
-          <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7.5" r="3.2"/><path d="M5.5 20c0-3.6 2.9-6.5 6.5-6.5s6.5 2.9 6.5 6.5"/><path d="M9.6 4.6c1.6-1.1 3.2-1.1 4.8 0"/></svg></span>
-          <h3>Cuts for children</h3>
-          <p>First haircuts without the rush or the tears. Children are welcome, and they enjoy it.</p>
-        </li>
-        
-        <li class="card reveal">
-          <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3h5v3.2l3.6 8.4A3 3 0 0 1 15.3 19H8.7a3 3 0 0 1-2.8-4.4L9.5 6.2Z"/><path d="M8 13.5h8"/></svg></span>
-          <h3>Products to take home</h3>
-          <p>The waxes, oils and shampoos we use in the chair are the same ones you can buy to use at home.</p>
-        </li>
-        
-        <li class="card reveal">
-          <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/><path d="M12 14v3.2M10.4 15.6h3.2"/></svg></span>
-          <h3>By appointment</h3>
-          <p>Call or message on WhatsApp and we will give you a time. No queue for you, no scramble for us.</p>
-        </li>
-        
-      </ul>
-      <p class="serveis__note">Prices are quoted in the shop or over the phone. Card, phone or cash.</p>
     </div>
   </section>
 
-  <section class="opinions" id="opinions" aria-labelledby="opinions-title">
+  <section class="section section--soft esencia__offers" id="serveis" aria-labelledby="serveis-title">
     <div class="wrap">
-      <div class="opinions__head reveal">
-        <div>
-          <p class="kicker">Reviews</p>
-          <h2 class="heading" id="opinions-title">Five stars, 147 times over</h2>
-          <p class="opinions__lead">What the people who sit here every month have to say.</p>
-        </div>
+      <div class="reveal">
+        <p class="eyebrow"></p>
+        <h2 class="h2" id="serveis-title">What you&#39;ll find</h2>
+        <p class="lead"></p>
+      </div>
+      <ul class="esencia-grid">
         
-        <p class="opinions__score">
-          <span class="opinions__star" aria-hidden="true">
+        <li class="card esencia-card reveal">
+          <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v8a3 3 0 0 0 6 0V3"/><path d="M7 11v10"/><path d="M17 3c-1.4 1.6-2 3.4-2 5.5S16 12 17 13v8"/></svg></span>
+          <h3>Listen</h3>
+          <p>Before the first cut we ask how you wear your hair, what you like, and how long you want to spend on it each morning.</p>
+        </li>
+        
+        <li class="card esencia-card reveal">
+          <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/><path d="m9.5 16 1.8 1.8 3.4-3.6"/></svg></span>
+          <h3>Cut</h3>
+          <p>Scissors, clippers and razor, in the order your hair asks for. No rush, and no cut you did not ask for.</p>
+        </li>
+        
+        <li class="card esencia-card reveal">
+          <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3"/><path d="M4 21h16"/><path d="M12 21V9"/><path d="M12 9 6 15h12L12 9Z"/></svg></span>
+          <h3>Finish</h3>
+          <p>Neckline tidied, product applied, and a clear explanation of how to keep the cut at home until the next visit.</p>
+        </li>
+        
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="com" aria-labelledby="com-title">
+    <div class="wrap">
+      <div class="esencia__stepsHead reveal">
+        <p class="eyebrow">Services</p>
+        <h2 class="h2" id="com-title">What happens in the chair</h2>
+        <p class="lead">Cuts, beards and shaves. Nothing more: what we do well, and what people round here come in for.</p>
+      </div>
+      <ol class="esencia-steps">
+        
+        <li class="esencia-step reveal">
+          <h3 class="esencia-step__title">Haircut</h3>
+          <p class="esencia-step__text">A cut shaped with scissors and clippers to suit your face and the time you want to spend on it each morning.</p>
+        </li>
+        
+        <li class="esencia-step reveal">
+          <h3 class="esencia-step__title">Beard trim</h3>
+          <p class="esencia-step__text">Shaped, trimmed and conditioned with a razor and products that do not irritate the skin.</p>
+        </li>
+        
+        <li class="esencia-step reveal">
+          <h3 class="esencia-step__title">Classic shave</h3>
+          <p class="esencia-step__text">Razor shave with a hot towel and a finishing massage. The old ritual, done unhurried.</p>
+        </li>
+        
+        <li class="esencia-step reveal">
+          <h3 class="esencia-step__title">Cuts for children</h3>
+          <p class="esencia-step__text">First haircuts without the rush or the tears. Children are welcome, and they enjoy it.</p>
+        </li>
+        
+        <li class="esencia-step reveal">
+          <h3 class="esencia-step__title">Products to take home</h3>
+          <p class="esencia-step__text">The waxes, oils and shampoos we use in the chair are the same ones you can buy to use at home.</p>
+        </li>
+        
+        <li class="esencia-step reveal">
+          <h3 class="esencia-step__title">By appointment</h3>
+          <p class="esencia-step__text">Call or message on WhatsApp and we will give you a time. No queue for you, no scramble for us.</p>
+        </li>
+        
+      </ol>
+      <p class="esencia__stepsNote">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        Prices are quoted in the shop or over the phone. Card, phone or cash.
+      </p>
+    </div>
+  </section>
+
+  
+
+  <section class="section" id="opinions" aria-labelledby="opinions-title">
+    <div class="wrap">
+      <div class="reviews__head reveal">
+        <div>
+          <p class="eyebrow">Reviews</p>
+          <h2 class="h2" id="opinions-title">Five stars, 147 times over</h2>
+          <p class="lead">What the people who sit here every month have to say.</p>
+        </div>
+        <div class="reviews__score">
+          <span class="reviews__star" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.4l-5.8 3.1 1.1-6.45-4.7-4.6 6.5-.95L12 2.6Z"/></svg>
           </span>
-          <b>5.0</b>
-          <span>147 reviews</span>
-        </p>
-        
+          <div>
+            <span class="reviews__value">5.0</span>
+            <span class="reviews__meta">147 reviews on Google</span>
+          </div>
+        </div>
       </div>
       <div class="quotes">
         
@@ -522,148 +512,158 @@
         </figure>
         
       </div>
-      <a class="opinions__all" href="https://www.google.com/maps/place//data=!4m4!3m3!1s0x12a38700df4b5ed9:0x460cac4b623f990a!9m1!1b1?g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">
+      <a class="reviews__all" href="https://www.google.com/maps/place//data=!4m4!3m3!1s0x12a38700df4b5ed9:0x460cac4b623f990a!9m1!1b1?g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">
         Read all the reviews on Google
         <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
       </a>
     </div>
   </section>
 
-  <section class="visita" id="visita" aria-labelledby="visita-title">
-    <div class="wrap visita__grid">
-      <div class="reveal">
-        <p class="kicker">Find us</p>
-        <h2 class="heading" id="visita-title">Carrer del Col·legi, 35</h2>
-        <p class="visita__lead">We are in central Vilanova, a step off the square. Call us, message us, or just come by.</p>
+  <section class="section section--soft" id="contacte" aria-labelledby="contacte-title">
+    <div class="wrap">
+      <div class="contact__grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="h2" id="contacte-title">Carrer del Col·legi, 35</h2>
+          <p class="lead">We are in central Vilanova, a step off the square. Call us, message us, or just come by.</p>
 
-        <div class="fitxa">
-          <div class="fitxa__row">
-            <span class="fitxa__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-            </span>
-            <div>
-              <div class="fitxa__label">Address</div>
-              <div class="fitxa__value"><a href="https://www.google.com/maps/dir/?api=1&amp;destination=41.2235678,1.7255220999999998" target="_blank" rel="noopener">Carrer del Col·legi, 35, Loc 20<br>08800 Vilanova i la Geltrú</a></div>
-              <div class="fitxa__meta">Barcelona, Spain · Plus code 6PFG+C6 Vilanova i la Geltrú, Spain</div>
-            </div>
-          </div>
-
-          <div class="fitxa__row">
-            <span class="fitxa__icon" aria-hidden="true">
+          <a class="contact__phone" href="tel:+34722388402">
+            <span class="contact__phoneIcon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.6a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.6 2.6.7a2 2 0 0 1 1.7 2.1Z"/></svg>
             </span>
-            <div>
-              <div class="fitxa__label">Phone</div>
-              <div class="fitxa__value"><a href="tel:+34722388402">722 38 84 02</a></div>
-              <div class="fitxa__meta">Mobile and WhatsApp: we answer the same day.</div>
-            </div>
-          </div>
-
-          <div class="fitxa__row">
-            <span class="fitxa__icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.5 9h17M3.5 15h17"/><path d="M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg>
+            <span>
+              <span class="contact__phoneNum">722 38 84 02</span>
+              <span class="contact__phoneNote">Call us to book a time.</span>
             </span>
-            <div>
-              <div class="fitxa__label">Google listing</div>
-              <div class="fitxa__value"><a href="https://maps.google.com/?cid=5047598722146343178&amp;g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">See the listing and reviews</a></div>
-              <div class="fitxa__meta">Address, photos and reviews kept up to date on the map.</div>
-            </div>
-          </div>
-        </div>
+          </a>
 
-        <div class="visita__actions">
           
-          <a class="button button--solid" href="https://wa.me/34722388402" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm4.52 12.09c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.79.97-.14.16-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.02 2.56c.12.17 1.75 2.67 4.25 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>
+          <a class="contact__wa" href="https://wa.me/34722388402" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-5.9-5.2c-.4-.7-.7-1.5-.5-2.2.1-.5.6-1.1 1-1.3.3-.2.7-.1.9.3l.7 1.5c.1.3.1.5-.1.7l-.5.6c-.1.2-.2.4 0 .7.5.9 1.4 1.8 2.4 2.3.3.2.5.1.7-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.7c.3.2.4.5.2.9Z"/></svg>
             Message on WhatsApp
           </a>
           
-          <a class="button button--line" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.2235678,1.7255220999999998" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 20 3 17V4l6 3 6-3 6 3v13l-6-3-6 3Z"/><path d="M9 7v13M15 4v13"/></svg>
-            Get directions
-          </a>
-        </div>
-      </div>
 
-      <div class="mapa" id="map-shell" data-map-loaded="false">
-        <div class="mapa__gate">
-          <span class="mapa__pin" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          </span>
-          <p>The map loads once you accept cookies.</p>
-          <button class="button button--solid" type="button" data-map-load>Load the map</button>
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <div class="contact-item__label">Address</div>
+                <div class="contact-item__value">
+                  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=41.2235678,1.7255220999999998" target="_blank" rel="noopener">Carrer del Col·legi, 35, Loc 20<br>08800 Vilanova i la Geltrú</a>
+                </div>
+                <div class="contact-item__meta">Barcelona, Spain</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <span class="contact-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" fill="none"/><path d="M4 9h16M9 4v16"/></svg>
+              </span>
+              <div>
+                <div class="contact-item__label">Plus code</div>
+                <div class="contact-item__value">6PFG+C6 Vilanova i la Geltrú, Spain</div>
+                <div class="contact-item__meta">
+                  <a href="https://maps.google.com/?cid=5047598722146343178&amp;g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">Google listing</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__actions">
+            <a class="btn btn--primary" href="tel:+34722388402">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.6a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.8.3 1.7.6 2.6.7a2 2 0 0 1 1.7 2.1Z"/></svg>
+              Call
+            </a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.2235678,1.7255220999999998" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 20 3 17V4l6 3 6-3 6 3v13l-6-3-6 3Z"/><path d="M9 7v13M15 4v13"/></svg>
+              Get directions
+            </a>
+          </div>
         </div>
-        <template id="map-template">
-          <iframe title="Map showing the location of Esencia Men Studio" src="https://www.google.com/maps?q=41.2235678,1.7255220999999998&amp;hl=en&amp;z=16&amp;output=embed" width="600" height="480" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-        </template>
+
+        <div class="map-shell" id="map-shell" data-map-loaded="false">
+          <div class="map-placeholder">
+            <div class="map-placeholder__inner">
+              <span class="map-placeholder__pin" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <p>The map loads once you accept cookies.</p>
+              <button class="btn btn--primary" type="button" data-map-load>Load the map</button>
+            </div>
+          </div>
+          <template id="map-template">
+            <iframe title="Map showing the location of Esencia Men Studio" src="https://www.google.com/maps?q=41.2235678,1.7255220999999998&amp;hl=en&amp;z=16&amp;output=embed" width="600" height="480" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </template>
+        </div>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer class="peu">
+<footer class="footer">
   <div class="wrap">
-    <div class="peu__grid">
+    <div class="footer__grid">
       <div>
-        <a class="sign sign--footer" href="../">
-          <span class="sign__mark" aria-hidden="true">
-            <svg viewBox="0 0 40 40" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="30" r="4.2"/>
-              <circle cx="11" cy="10" r="4.2"/>
-              <path d="M14.2 27.3 33 8.5M14.2 12.7 33 31.5"/>
-              <path d="M22.4 20.4 27 25"/>
-            </svg>
-          </span>
-          <span class="sign__text"><span class="sign__name">Esencia Men Studio</span></span>
+        <a class="brand" href="../">
+          <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="30" r="4.2"/>
+          <circle cx="11" cy="10" r="4.2"/>
+          <path d="M14.2 27.3 33 8.5M14.2 12.7 33 31.5"/>
+          <path d="M22.4 20.4 27 25"/>
+        </svg>
+          <span class="brand__text"><span class="brand__name">Esencia Men Studio</span></span>
         </a>
-        <p class="peu__tagline">A barbershop in central Vilanova i la Geltrú. Cuts, beards and shaves by appointment.</p>
+        <p>A barbershop in central Vilanova i la Geltrú. Cuts, beards and shaves by appointment.</p>
       </div>
       <div>
-        <h2 class="peu__title">Sections</h2>
-        <ul class="peu__list">
+        <h2>Sections</h2>
+        <ul>
           <li><a href="#ofici">The craft</a></li>
           <li><a href="#serveis">Services</a></li>
-          <li><a href="#opinions">Reviews</a></li>
-          <li><a href="#visita">Find us</a></li>
+          <li><a href="#com">Reviews</a></li>
+          <li><a href="#opinions">Find us</a></li>
         </ul>
       </div>
       <div>
-        <h2 class="peu__title">Contact</h2>
-        <ul class="peu__list">
+        <h2>Contact</h2>
+        <ul>
           <li><a href="tel:+34722388402">722 38 84 02</a></li>
-          
-          <li><a href="https://maps.google.com/?cid=5047598722146343178&amp;g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener nofollow">Google listing</a></li>
-          
           <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=41.2235678,1.7255220999999998" target="_blank" rel="noopener">Carrer del Col·legi, 35, Loc 20</a></li>
           <li>08800 Vilanova i la Geltrú</li>
+          <li><a href="https://maps.google.com/?cid=5047598722146343178&amp;g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">Google listing</a></li>
         </ul>
       </div>
       <div>
-        <h2 class="peu__title">Information</h2>
-        <ul class="peu__list">
-          <li><a href="#visita">Find us</a></li>
+        <h2>Information</h2>
+        <ul>
+          <li><a href="#contacte">Contact</a></li>
+          <li><a href="#" data-cookie-open>Cookies</a></li>
+          <li><a href="https://maps.google.com/?cid=5047598722146343178&amp;g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">Google listing</a></li>
         </ul>
       </div>
     </div>
-    <div class="peu__legal">
-      <p>This site collects no personal data beyond the cookies you accept.</p>
+    <div class="footer__legal">
+      <p>This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles.</p>
     </div>
     <p class="sm-credit">© <span class="sm-credit__year">2026</span> Data Rellie S.L. <a href="https://www.vilanovailageltru.info/" target="_blank" rel="noopener">https://www.vilanovailageltru.info/</a></p>
   </div>
 </footer>
 
 <div class="cookiebar" id="cookiebar" role="region" aria-label="Cookies" data-visible="false">
-  <p>We use cookies to see how many people visit the site and which pages they read. If you accept, we also load the Google map. You can decline and the site works just the same.</p>
+  <p>We use analytics cookies to see how the site is used. You can accept them or keep only the essential ones.</p>
   <div class="cookiebar__actions">
-    <button class="cookiebar__reject" type="button" data-cookie="essential">Essential only</button>
-    <button class="cookiebar__accept" type="button" data-cookie="accept">Accept</button>
+    <button class="btn cookiebar__reject" type="button" data-cookie="essential">Essentials only</button>
+    <button class="btn cookiebar__accept" type="button" data-cookie="accept">Accept</button>
   </div>
 </div>
 
 <script src="../assets/js/components.js" defer></script>
 <script src="../assets/js/main.js" defer></script>
-<script type="application/json" id="sm-offer-config">{"offerEnds":"2026-12-19","offerEndsLabel":"19 December 2026","buyUrl":"","offerEmail":"","phoneE164":"+34722388402","copy":{"kicker":"Made to measure for your business","title":"You only have to decide whether you want it.","lead":"","priceWasLabel":"Built from scratch","priceWas":"€800 – 1,800 + maintenance","priceNowLabel":"With us","priceNow":"€120","priceNowNote":"a year + VAT","priceEquiv":"","features":["Subdomain and hosting included","In Catalan, Spanish and English","Designed for mobile, tablet and desktop","With a selection of your customers' best Google reviews"],"until":"Online until","days":"{n} days left","cta":"I'll keep it","ctaPhone":"Call and claim it","ctaMail":"Write and claim it","contact":"Talk to someone on the team","call":"Call us","close":"Close","pill":"What happens to this site?","foot":"{terms}","termsLabel":"Terms","barLead":"Your website for","termsHrefBase":"https://websites.datarellie.com/conditions.html"}}</script>
+<script type="application/json" id="sm-offer-config">{"offerEnds":"2026-12-19","offerEndsLabel":"19 December 2026","buyUrl":"","offerEmail":"","phoneE164":"+34722388402","copy":{"kicker":"We built it for your business","title":"You only have to decide whether you want it.","lead":"","priceWasLabel":"Building it from scratch","priceWas":"€800 – 1,800 + maintenance","priceNowLabel":"With us","priceNow":"€120","priceNowNote":"a year + VAT","priceEquiv":"That is €10 a month, all included.","features":["Three languages: Catalan, Spanish and English","Ready for Google and for AI assistants","Your real Google reviews, already in place","Built for phone, tablet and desktop"],"until":"Online until","days":"{n} days left","cta":"I'll take it","ctaPhone":"Call and keep it","ctaMail":"Write and keep it","contact":"Talk to someone on the team","call":"Call us","close":"Close","pill":"What is this website?","foot":"Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.","termsLabel":"Terms","termsHrefBase":"https://static-websites.datarellie.com/conditions.html"}}</script>
 <script src="../assets/js/offer-panel.js" defer></script>
 <script src="../assets/js/header-tools.js" defer></script>
 </body>

@@ -78,7 +78,6 @@
   "photoCreditUrl": "https://maps.google.com/maps/contrib/101771824316828077491",
   "siteDomain": "vilanovailageltru.info",
   "shortName": "Esencia Men",
-  "photoSelector": ".retrat img",
   "cardRenderWidth": 1000,
   "redirects": {
     "ca": "/"

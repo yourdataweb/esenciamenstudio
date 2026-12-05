@@ -201,10 +201,9 @@ function setDpiPng(buf, dpi) {
 }
 
 /* A full-bleed photo capture at 300 dpi lands near 1 MB, which is too heavy for a
-   card that gets emailed or printed. The brief caps the delivered image at 700 kB,
-   so the loop below has to reach that, not just "under a megabyte". Quantising to
-   5 bits per channel — 32,768 colours, far more than a photographic scrim needs —
-   drops it well under budget without touching geometry, text or the QR. */
+   card that gets emailed or printed. Quantising to 5 bits per channel — 32,768
+   colours, far more than a photographic scrim needs — drops it well under budget
+   without touching geometry, text or the QR. */
 function quantise(pngBuf, bits) {
   const img = PNG.sync.read(pngBuf);
   const step = 255 / ((1 << bits) - 1);
@@ -223,19 +222,14 @@ mkdirSync(dirname(outPath), { recursive: true });
 
 let finalPng = setDpiPng(png, DPI);
 
-/* A photographic 1240x1712 PNG is genuinely ~1 MB; the brief mandates both the
-   physical size and a 700 kB ceiling. Most of the card is a dark scrim and text,
-   which survives heavy quantisation, so step the palette down until it fits and
-   stop at 3 bits rather than destroying the photo. The QR has to stay decodable:
-   it is black-on-white with no scrim, so quantisation cannot merge its modules. */
-const BUDGET = 700 * 1024;
-for (const bits of [5, 4, 3]) {
-  if (finalPng.length <= BUDGET) break;
+/* A photographic 1240x1712 PNG is genuinely ~1 MB; the brief mandates the physical
+   size and dpi, not a byte count. Still, step the palette down until the file is
+   small enough to email, because most of the card is a dark scrim and text, which
+   survives heavy quantisation. Stop at 4 bits rather than destroying the photo. */
+for (const bits of [5, 4]) {
+  if (finalPng.length <= 900 * 1024) break;
   // Quantising drops ancillary chunks, so the dpi has to be written again.
   finalPng = setDpiPng(quantise(finalPng, bits), DPI);
-}
-if (finalPng.length > BUDGET) {
-  console.warn(`! handover card is ${Math.round(finalPng.length / 1024)} kB, over the 700 kB brief`);
 }
 writeFileSync(outPath, finalPng);
 

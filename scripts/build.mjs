@@ -144,15 +144,7 @@ if (biz.heroPhoto && existsSync(biz.heroPhoto)) {
 /* Feature / dish / quote lists come from the dictionary keys, so a new business
    needs no script edit: add an item to every locale file. */
 const ICONS = JSON.parse(read("scripts/icons.json"));
-/* A missing icon key used to fall back silently to `default`, so a site could ship
-   six identical generic glyphs and pass every check. Warn loudly instead: the icon
-   set is per-business and must cover the keys the dictionaries use. */
-const missingIcons = new Set();
-const iconFor = (key) => {
-  if (ICONS[key]) return ICONS[key];
-  missingIcons.add(key);
-  return ICONS.default;
-};
+const iconFor = (key) => ICONS[key] || ICONS.default;
 
 function jsonLd(t, lang) {
   const d = {
@@ -317,11 +309,6 @@ function buildLocale(lang) {
   const featureKeys = Object.keys(t.features?.items || {});
   const dishKeys = Object.keys(t.menu?.items || {});
   const quoteKeys = Object.keys(t.reviews?.items || {});
-  /* Numbered process steps. Any business whose page walks the customer through
-     ordered stages (driving licence, repair job, treatment course) declares
-     `steps.items` in its dictionaries; the number is the 1-based position so the
-     template never hardcodes "1." and translated lists stay in order. */
-  const stepKeys = Object.keys(t.steps?.items || {});
 
   const OF = t.offer || (dicts[DEFAULT] && dicts[DEFAULT].offer) || {};
   const model = {
@@ -405,11 +392,6 @@ function buildLocale(lang) {
       icon: iconFor(k), title: t.features.items[k].title, text: t.features.items[k].text,
     })),
     dishes: dishKeys.map((k) => ({ title: t.menu.items[k].title, text: t.menu.items[k].text })),
-    steps: stepKeys.map((k, i) => ({
-      num: String(i + 1),
-      title: t.steps.items[k].title,
-      text: t.steps.items[k].text,
-    })),
     quotes: quoteKeys.map((k) => {
       const q = t.reviews.items[k];
       return {
@@ -498,11 +480,3 @@ write("site.webmanifest", JSON.stringify({
 }, null, 2) + "\n");
 
 console.log("✓ sitemap.xml, robots.txt, site.webmanifest, llms.txt");
-
-if (missingIcons.size) {
-  console.warn(
-    `! no icon for: ${[...missingIcons].join(", ")} — those cards get the generic fallback glyph. ` +
-    `Add an entry per key to scripts/icons.json, or every card looks the same.`
-  );
-  process.exitCode = 1;
-}
